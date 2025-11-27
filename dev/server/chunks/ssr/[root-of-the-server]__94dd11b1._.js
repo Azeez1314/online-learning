@@ -1,900 +1,1886 @@
 module.exports = [
-"[project]/src/app/favicon.ico.mjs { IMAGE => \"[project]/src/app/favicon.ico (static in ecmascript, tag client)\" } [app-rsc] (structured image object, ecmascript, Next.js Server Component)", ((__turbopack_context__) => {
+  '[project]/src/app/favicon.ico.mjs { IMAGE => "[project]/src/app/favicon.ico (static in ecmascript, tag client)" } [app-rsc] (structured image object, ecmascript, Next.js Server Component)',
+  (__turbopack_context__) => {
+    __turbopack_context__.n(
+      __turbopack_context__.i(
+        '[project]/src/app/favicon.ico.mjs { IMAGE => "[project]/src/app/favicon.ico (static in ecmascript, tag client)" } [app-rsc] (structured image object, ecmascript)',
+      ),
+    );
+  },
+  "[externals]/next/dist/shared/lib/no-fallback-error.external.js [external] (next/dist/shared/lib/no-fallback-error.external.js, cjs)",
+  (__turbopack_context__, module, exports) => {
+    const mod = __turbopack_context__.x(
+      "next/dist/shared/lib/no-fallback-error.external.js",
+      () => require("next/dist/shared/lib/no-fallback-error.external.js"),
+    );
 
-__turbopack_context__.n(__turbopack_context__.i("[project]/src/app/favicon.ico.mjs { IMAGE => \"[project]/src/app/favicon.ico (static in ecmascript, tag client)\" } [app-rsc] (structured image object, ecmascript)"));
-}),
-"[externals]/next/dist/shared/lib/no-fallback-error.external.js [external] (next/dist/shared/lib/no-fallback-error.external.js, cjs)", ((__turbopack_context__, module, exports) => {
+    module.exports = mod;
+  },
+  "[project]/src/app/layout.tsx [app-rsc] (ecmascript, Next.js Server Component)",
+  (__turbopack_context__) => {
+    __turbopack_context__.n(
+      __turbopack_context__.i(
+        "[project]/src/app/layout.tsx [app-rsc] (ecmascript)",
+      ),
+    );
+  },
+  "[project]/src/components/nav/nav-bar.tsx [app-rsc] (ecmascript)",
+  (__turbopack_context__) => {
+    "use strict";
 
-const mod = __turbopack_context__.x("next/dist/shared/lib/no-fallback-error.external.js", () => require("next/dist/shared/lib/no-fallback-error.external.js"));
-
-module.exports = mod;
-}),
-"[project]/src/app/layout.tsx [app-rsc] (ecmascript, Next.js Server Component)", ((__turbopack_context__) => {
-
-__turbopack_context__.n(__turbopack_context__.i("[project]/src/app/layout.tsx [app-rsc] (ecmascript)"));
-}),
-"[project]/src/components/nav/nav-bar.tsx [app-rsc] (ecmascript)", ((__turbopack_context__) => {
-"use strict";
-
-__turbopack_context__.s([
-    "NavBar",
-    ()=>NavBar
-]);
-var __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$server$2f$route$2d$modules$2f$app$2d$page$2f$vendored$2f$rsc$2f$react$2d$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$rsc$5d$__$28$ecmascript$29$__ = __turbopack_context__.i("[project]/node_modules/next/dist/server/route-modules/app-page/vendored/rsc/react-jsx-dev-runtime.js [app-rsc] (ecmascript)");
-var __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$lucide$2d$react$2f$dist$2f$esm$2f$icons$2f$bell$2e$js__$5b$app$2d$rsc$5d$__$28$ecmascript$29$__$3c$export__default__as__Bell$3e$__ = __turbopack_context__.i("[project]/node_modules/lucide-react/dist/esm/icons/bell.js [app-rsc] (ecmascript) <export default as Bell>");
-var __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$lucide$2d$react$2f$dist$2f$esm$2f$icons$2f$menu$2e$js__$5b$app$2d$rsc$5d$__$28$ecmascript$29$__$3c$export__default__as__Menu$3e$__ = __turbopack_context__.i("[project]/node_modules/lucide-react/dist/esm/icons/menu.js [app-rsc] (ecmascript) <export default as Menu>");
-;
-;
-function NavBar() {
-    return(// <nav className="w-full border-b bg-white/80 backdrop-blur supports-[backdrop-filter]:bg-white/60 sticky top-0 z-50">
-    //   <div className="container mx-auto flex h-16 items-center justify-between px-4">
-    //     <div className="flex items-center gap-2">
-    //       <Link
-    //         href="/"
-    //         className="font-bold text-xl tracking-tight text-gray-900"
-    //       >
-    //         Online Learning
-    //       </Link>
-    //     </div>
-    //     <NavigationMenu>
-    //       <NavigationMenuList className="flex items-center gap-2">
-    //         <NavigationMenuItem>
-    //           <Button asChild variant="outline">
-    //             <Link href="/signin">Sign In</Link>
-    //           </Button>
-    //         </NavigationMenuItem>
-    //         <NavigationMenuItem>
-    //           <Button asChild>
-    //             <Link href="/signup">Sign Up</Link>
-    //           </Button>
-    //         </NavigationMenuItem>
-    //       </NavigationMenuList>
-    //     </NavigationMenu>
-    //   </div>
-    // </nav>
-    /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$server$2f$route$2d$modules$2f$app$2d$page$2f$vendored$2f$rsc$2f$react$2d$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$rsc$5d$__$28$ecmascript$29$__["jsxDEV"])("div", {
-        className: "min-h-screen bg-gray-50",
-        children: /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$server$2f$route$2d$modules$2f$app$2d$page$2f$vendored$2f$rsc$2f$react$2d$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$rsc$5d$__$28$ecmascript$29$__["jsxDEV"])("header", {
-            className: "flex items-center justify-between px-8 py-4 bg-white shadow-sm",
-            children: [
-                /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$server$2f$route$2d$modules$2f$app$2d$page$2f$vendored$2f$rsc$2f$react$2d$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$rsc$5d$__$28$ecmascript$29$__["jsxDEV"])("div", {
-                    className: "flex items-center gap-3",
-                    children: [
-                        /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$server$2f$route$2d$modules$2f$app$2d$page$2f$vendored$2f$rsc$2f$react$2d$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$rsc$5d$__$28$ecmascript$29$__["jsxDEV"])(__TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$lucide$2d$react$2f$dist$2f$esm$2f$icons$2f$menu$2e$js__$5b$app$2d$rsc$5d$__$28$ecmascript$29$__$3c$export__default__as__Menu$3e$__["Menu"], {
-                            className: "h-6 w-6 text-gray-600 md:hidden"
-                        }, void 0, false, {
-                            fileName: "[project]/src/components/nav/nav-bar.tsx",
+    __turbopack_context__.s(["NavBar", () => NavBar]);
+    var __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$server$2f$route$2d$modules$2f$app$2d$page$2f$vendored$2f$rsc$2f$react$2d$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$rsc$5d$__$28$ecmascript$29$__ =
+      __turbopack_context__.i(
+        "[project]/node_modules/next/dist/server/route-modules/app-page/vendored/rsc/react-jsx-dev-runtime.js [app-rsc] (ecmascript)",
+      );
+    var __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$lucide$2d$react$2f$dist$2f$esm$2f$icons$2f$bell$2e$js__$5b$app$2d$rsc$5d$__$28$ecmascript$29$__$3c$export__default__as__Bell$3e$__ =
+      __turbopack_context__.i(
+        "[project]/node_modules/lucide-react/dist/esm/icons/bell.js [app-rsc] (ecmascript) <export default as Bell>",
+      );
+    var __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$lucide$2d$react$2f$dist$2f$esm$2f$icons$2f$menu$2e$js__$5b$app$2d$rsc$5d$__$28$ecmascript$29$__$3c$export__default__as__Menu$3e$__ =
+      __turbopack_context__.i(
+        "[project]/node_modules/lucide-react/dist/esm/icons/menu.js [app-rsc] (ecmascript) <export default as Menu>",
+      );
+    function NavBar() {
+      return (
+        // <nav className="w-full border-b bg-white/80 backdrop-blur supports-[backdrop-filter]:bg-white/60 sticky top-0 z-50">
+        //   <div className="container mx-auto flex h-16 items-center justify-between px-4">
+        //     <div className="flex items-center gap-2">
+        //       <Link
+        //         href="/"
+        //         className="font-bold text-xl tracking-tight text-gray-900"
+        //       >
+        //         Online Learning
+        //       </Link>
+        //     </div>
+        //     <NavigationMenu>
+        //       <NavigationMenuList className="flex items-center gap-2">
+        //         <NavigationMenuItem>
+        //           <Button asChild variant="outline">
+        //             <Link href="/signin">Sign In</Link>
+        //           </Button>
+        //         </NavigationMenuItem>
+        //         <NavigationMenuItem>
+        //           <Button asChild>
+        //             <Link href="/signup">Sign Up</Link>
+        //           </Button>
+        //         </NavigationMenuItem>
+        //       </NavigationMenuList>
+        //     </NavigationMenu>
+        //   </div>
+        // </nav>
+        /*#__PURE__*/ (0,
+        __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$server$2f$route$2d$modules$2f$app$2d$page$2f$vendored$2f$rsc$2f$react$2d$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$rsc$5d$__$28$ecmascript$29$__[
+          "jsxDEV"
+        ])(
+          "div",
+          {
+            className: "min-h-screen bg-gray-50",
+            children: /*#__PURE__*/ (0,
+            __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$server$2f$route$2d$modules$2f$app$2d$page$2f$vendored$2f$rsc$2f$react$2d$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$rsc$5d$__$28$ecmascript$29$__[
+              "jsxDEV"
+            ])(
+              "header",
+              {
+                className:
+                  "flex items-center justify-between px-8 py-4 bg-white shadow-sm",
+                children: [
+                  /*#__PURE__*/ (0,
+                  __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$server$2f$route$2d$modules$2f$app$2d$page$2f$vendored$2f$rsc$2f$react$2d$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$rsc$5d$__$28$ecmascript$29$__[
+                    "jsxDEV"
+                  ])(
+                    "div",
+                    {
+                      className: "flex items-center gap-3",
+                      children: [
+                        /*#__PURE__*/ (0,
+                        __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$server$2f$route$2d$modules$2f$app$2d$page$2f$vendored$2f$rsc$2f$react$2d$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$rsc$5d$__$28$ecmascript$29$__[
+                          "jsxDEV"
+                        ])(
+                          __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$lucide$2d$react$2f$dist$2f$esm$2f$icons$2f$menu$2e$js__$5b$app$2d$rsc$5d$__$28$ecmascript$29$__$3c$export__default__as__Menu$3e$__[
+                            "Menu"
+                          ],
+                          {
+                            className: "h-6 w-6 text-gray-600 md:hidden",
+                          },
+                          void 0,
+                          false,
+                          {
+                            fileName:
+                              "[project]/src/components/nav/nav-bar.tsx",
                             lineNumber: 46,
-                            columnNumber: 9
-                        }, this),
-                        /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$server$2f$route$2d$modules$2f$app$2d$page$2f$vendored$2f$rsc$2f$react$2d$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$rsc$5d$__$28$ecmascript$29$__["jsxDEV"])("div", {
+                            columnNumber: 9,
+                          },
+                          this,
+                        ),
+                        /*#__PURE__*/ (0,
+                        __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$server$2f$route$2d$modules$2f$app$2d$page$2f$vendored$2f$rsc$2f$react$2d$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$rsc$5d$__$28$ecmascript$29$__[
+                          "jsxDEV"
+                        ])(
+                          "div",
+                          {
                             className: "flex items-center gap-2",
                             children: [
-                                /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$server$2f$route$2d$modules$2f$app$2d$page$2f$vendored$2f$rsc$2f$react$2d$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$rsc$5d$__$28$ecmascript$29$__["jsxDEV"])("div", {
-                                    className: "h-7 w-7 rounded-md bg-blue-600"
-                                }, void 0, false, {
-                                    fileName: "[project]/src/components/nav/nav-bar.tsx",
-                                    lineNumber: 48,
-                                    columnNumber: 11
-                                }, this),
-                                /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$server$2f$route$2d$modules$2f$app$2d$page$2f$vendored$2f$rsc$2f$react$2d$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$rsc$5d$__$28$ecmascript$29$__["jsxDEV"])("span", {
-                                    className: "text-xl font-semibold",
-                                    children: "Online Learning"
-                                }, void 0, false, {
-                                    fileName: "[project]/src/components/nav/nav-bar.tsx",
-                                    lineNumber: 49,
-                                    columnNumber: 11
-                                }, this)
-                            ]
-                        }, void 0, true, {
-                            fileName: "[project]/src/components/nav/nav-bar.tsx",
+                              /*#__PURE__*/ (0,
+                              __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$server$2f$route$2d$modules$2f$app$2d$page$2f$vendored$2f$rsc$2f$react$2d$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$rsc$5d$__$28$ecmascript$29$__[
+                                "jsxDEV"
+                              ])(
+                                "div",
+                                {
+                                  className: "h-7 w-7 rounded-md bg-blue-600",
+                                },
+                                void 0,
+                                false,
+                                {
+                                  fileName:
+                                    "[project]/src/components/nav/nav-bar.tsx",
+                                  lineNumber: 48,
+                                  columnNumber: 11,
+                                },
+                                this,
+                              ),
+                              /*#__PURE__*/ (0,
+                              __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$server$2f$route$2d$modules$2f$app$2d$page$2f$vendored$2f$rsc$2f$react$2d$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$rsc$5d$__$28$ecmascript$29$__[
+                                "jsxDEV"
+                              ])(
+                                "span",
+                                {
+                                  className: "text-xl font-semibold",
+                                  children: "Online Learning",
+                                },
+                                void 0,
+                                false,
+                                {
+                                  fileName:
+                                    "[project]/src/components/nav/nav-bar.tsx",
+                                  lineNumber: 49,
+                                  columnNumber: 11,
+                                },
+                                this,
+                              ),
+                            ],
+                          },
+                          void 0,
+                          true,
+                          {
+                            fileName:
+                              "[project]/src/components/nav/nav-bar.tsx",
                             lineNumber: 47,
-                            columnNumber: 9
-                        }, this)
-                    ]
-                }, void 0, true, {
-                    fileName: "[project]/src/components/nav/nav-bar.tsx",
-                    lineNumber: 45,
-                    columnNumber: 7
-                }, this),
-                /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$server$2f$route$2d$modules$2f$app$2d$page$2f$vendored$2f$rsc$2f$react$2d$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$rsc$5d$__$28$ecmascript$29$__["jsxDEV"])("nav", {
-                    className: "hidden md:flex items-center gap-8 text-gray-700",
-                    children: [
-                        /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$server$2f$route$2d$modules$2f$app$2d$page$2f$vendored$2f$rsc$2f$react$2d$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$rsc$5d$__$28$ecmascript$29$__["jsxDEV"])("a", {
+                            columnNumber: 9,
+                          },
+                          this,
+                        ),
+                      ],
+                    },
+                    void 0,
+                    true,
+                    {
+                      fileName: "[project]/src/components/nav/nav-bar.tsx",
+                      lineNumber: 45,
+                      columnNumber: 7,
+                    },
+                    this,
+                  ),
+                  /*#__PURE__*/ (0,
+                  __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$server$2f$route$2d$modules$2f$app$2d$page$2f$vendored$2f$rsc$2f$react$2d$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$rsc$5d$__$28$ecmascript$29$__[
+                    "jsxDEV"
+                  ])(
+                    "nav",
+                    {
+                      className:
+                        "hidden md:flex items-center gap-8 text-gray-700",
+                      children: [
+                        /*#__PURE__*/ (0,
+                        __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$server$2f$route$2d$modules$2f$app$2d$page$2f$vendored$2f$rsc$2f$react$2d$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$rsc$5d$__$28$ecmascript$29$__[
+                          "jsxDEV"
+                        ])(
+                          "a",
+                          {
                             className: "hover:text-black",
                             href: "#",
-                            children: "Dashboard"
-                        }, void 0, false, {
-                            fileName: "[project]/src/components/nav/nav-bar.tsx",
+                            children: "Dashboard",
+                          },
+                          void 0,
+                          false,
+                          {
+                            fileName:
+                              "[project]/src/components/nav/nav-bar.tsx",
                             lineNumber: 54,
-                            columnNumber: 9
-                        }, this),
-                        /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$server$2f$route$2d$modules$2f$app$2d$page$2f$vendored$2f$rsc$2f$react$2d$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$rsc$5d$__$28$ecmascript$29$__["jsxDEV"])("a", {
+                            columnNumber: 9,
+                          },
+                          this,
+                        ),
+                        /*#__PURE__*/ (0,
+                        __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$server$2f$route$2d$modules$2f$app$2d$page$2f$vendored$2f$rsc$2f$react$2d$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$rsc$5d$__$28$ecmascript$29$__[
+                          "jsxDEV"
+                        ])(
+                          "a",
+                          {
                             className: "hover:text-black",
                             href: "#",
-                            children: "Courses"
-                        }, void 0, false, {
-                            fileName: "[project]/src/components/nav/nav-bar.tsx",
+                            children: "Courses",
+                          },
+                          void 0,
+                          false,
+                          {
+                            fileName:
+                              "[project]/src/components/nav/nav-bar.tsx",
                             lineNumber: 55,
-                            columnNumber: 9
-                        }, this),
-                        /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$server$2f$route$2d$modules$2f$app$2d$page$2f$vendored$2f$rsc$2f$react$2d$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$rsc$5d$__$28$ecmascript$29$__["jsxDEV"])("a", {
+                            columnNumber: 9,
+                          },
+                          this,
+                        ),
+                        /*#__PURE__*/ (0,
+                        __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$server$2f$route$2d$modules$2f$app$2d$page$2f$vendored$2f$rsc$2f$react$2d$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$rsc$5d$__$28$ecmascript$29$__[
+                          "jsxDEV"
+                        ])(
+                          "a",
+                          {
                             className: "hover:text-black",
                             href: "#",
-                            children: "Messages"
-                        }, void 0, false, {
-                            fileName: "[project]/src/components/nav/nav-bar.tsx",
+                            children: "Messages",
+                          },
+                          void 0,
+                          false,
+                          {
+                            fileName:
+                              "[project]/src/components/nav/nav-bar.tsx",
                             lineNumber: 56,
-                            columnNumber: 9
-                        }, this),
-                        /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$server$2f$route$2d$modules$2f$app$2d$page$2f$vendored$2f$rsc$2f$react$2d$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$rsc$5d$__$28$ecmascript$29$__["jsxDEV"])("a", {
+                            columnNumber: 9,
+                          },
+                          this,
+                        ),
+                        /*#__PURE__*/ (0,
+                        __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$server$2f$route$2d$modules$2f$app$2d$page$2f$vendored$2f$rsc$2f$react$2d$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$rsc$5d$__$28$ecmascript$29$__[
+                          "jsxDEV"
+                        ])(
+                          "a",
+                          {
                             className: "hover:text-black",
                             href: "#",
-                            children: "Resources"
-                        }, void 0, false, {
-                            fileName: "[project]/src/components/nav/nav-bar.tsx",
+                            children: "Resources",
+                          },
+                          void 0,
+                          false,
+                          {
+                            fileName:
+                              "[project]/src/components/nav/nav-bar.tsx",
                             lineNumber: 57,
-                            columnNumber: 9
-                        }, this)
-                    ]
-                }, void 0, true, {
-                    fileName: "[project]/src/components/nav/nav-bar.tsx",
-                    lineNumber: 53,
-                    columnNumber: 7
-                }, this),
-                /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$server$2f$route$2d$modules$2f$app$2d$page$2f$vendored$2f$rsc$2f$react$2d$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$rsc$5d$__$28$ecmascript$29$__["jsxDEV"])("div", {
-                    className: "flex items-center gap-4",
-                    children: [
-                        /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$server$2f$route$2d$modules$2f$app$2d$page$2f$vendored$2f$rsc$2f$react$2d$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$rsc$5d$__$28$ecmascript$29$__["jsxDEV"])(__TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$lucide$2d$react$2f$dist$2f$esm$2f$icons$2f$bell$2e$js__$5b$app$2d$rsc$5d$__$28$ecmascript$29$__$3c$export__default__as__Bell$3e$__["Bell"], {
-                            className: "h-5 w-5 text-gray-600"
-                        }, void 0, false, {
-                            fileName: "[project]/src/components/nav/nav-bar.tsx",
+                            columnNumber: 9,
+                          },
+                          this,
+                        ),
+                      ],
+                    },
+                    void 0,
+                    true,
+                    {
+                      fileName: "[project]/src/components/nav/nav-bar.tsx",
+                      lineNumber: 53,
+                      columnNumber: 7,
+                    },
+                    this,
+                  ),
+                  /*#__PURE__*/ (0,
+                  __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$server$2f$route$2d$modules$2f$app$2d$page$2f$vendored$2f$rsc$2f$react$2d$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$rsc$5d$__$28$ecmascript$29$__[
+                    "jsxDEV"
+                  ])(
+                    "div",
+                    {
+                      className: "flex items-center gap-4",
+                      children: [
+                        /*#__PURE__*/ (0,
+                        __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$server$2f$route$2d$modules$2f$app$2d$page$2f$vendored$2f$rsc$2f$react$2d$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$rsc$5d$__$28$ecmascript$29$__[
+                          "jsxDEV"
+                        ])(
+                          __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$lucide$2d$react$2f$dist$2f$esm$2f$icons$2f$bell$2e$js__$5b$app$2d$rsc$5d$__$28$ecmascript$29$__$3c$export__default__as__Bell$3e$__[
+                            "Bell"
+                          ],
+                          {
+                            className: "h-5 w-5 text-gray-600",
+                          },
+                          void 0,
+                          false,
+                          {
+                            fileName:
+                              "[project]/src/components/nav/nav-bar.tsx",
                             lineNumber: 61,
-                            columnNumber: 9
-                        }, this),
-                        /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$server$2f$route$2d$modules$2f$app$2d$page$2f$vendored$2f$rsc$2f$react$2d$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$rsc$5d$__$28$ecmascript$29$__["jsxDEV"])("div", {
+                            columnNumber: 9,
+                          },
+                          this,
+                        ),
+                        /*#__PURE__*/ (0,
+                        __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$server$2f$route$2d$modules$2f$app$2d$page$2f$vendored$2f$rsc$2f$react$2d$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$rsc$5d$__$28$ecmascript$29$__[
+                          "jsxDEV"
+                        ])(
+                          "div",
+                          {
                             className: "flex items-center gap-2",
                             children: [
-                                /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$server$2f$route$2d$modules$2f$app$2d$page$2f$vendored$2f$rsc$2f$react$2d$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$rsc$5d$__$28$ecmascript$29$__["jsxDEV"])("div", {
-                                    className: "h-8 w-8 rounded-full bg-blue-400"
-                                }, void 0, false, {
-                                    fileName: "[project]/src/components/nav/nav-bar.tsx",
-                                    lineNumber: 63,
-                                    columnNumber: 11
-                                }, this),
-                                /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$server$2f$route$2d$modules$2f$app$2d$page$2f$vendored$2f$rsc$2f$react$2d$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$rsc$5d$__$28$ecmascript$29$__["jsxDEV"])("span", {
-                                    className: "font-medium",
-                                    children: "Jane Doe"
-                                }, void 0, false, {
-                                    fileName: "[project]/src/components/nav/nav-bar.tsx",
-                                    lineNumber: 64,
-                                    columnNumber: 11
-                                }, this)
-                            ]
-                        }, void 0, true, {
-                            fileName: "[project]/src/components/nav/nav-bar.tsx",
+                              /*#__PURE__*/ (0,
+                              __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$server$2f$route$2d$modules$2f$app$2d$page$2f$vendored$2f$rsc$2f$react$2d$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$rsc$5d$__$28$ecmascript$29$__[
+                                "jsxDEV"
+                              ])(
+                                "div",
+                                {
+                                  className: "h-8 w-8 rounded-full bg-blue-400",
+                                },
+                                void 0,
+                                false,
+                                {
+                                  fileName:
+                                    "[project]/src/components/nav/nav-bar.tsx",
+                                  lineNumber: 63,
+                                  columnNumber: 11,
+                                },
+                                this,
+                              ),
+                              /*#__PURE__*/ (0,
+                              __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$server$2f$route$2d$modules$2f$app$2d$page$2f$vendored$2f$rsc$2f$react$2d$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$rsc$5d$__$28$ecmascript$29$__[
+                                "jsxDEV"
+                              ])(
+                                "span",
+                                {
+                                  className: "font-medium",
+                                  children: "Jane Doe",
+                                },
+                                void 0,
+                                false,
+                                {
+                                  fileName:
+                                    "[project]/src/components/nav/nav-bar.tsx",
+                                  lineNumber: 64,
+                                  columnNumber: 11,
+                                },
+                                this,
+                              ),
+                            ],
+                          },
+                          void 0,
+                          true,
+                          {
+                            fileName:
+                              "[project]/src/components/nav/nav-bar.tsx",
                             lineNumber: 62,
-                            columnNumber: 9
-                        }, this)
-                    ]
-                }, void 0, true, {
-                    fileName: "[project]/src/components/nav/nav-bar.tsx",
-                    lineNumber: 60,
-                    columnNumber: 7
-                }, this)
-            ]
-        }, void 0, true, {
+                            columnNumber: 9,
+                          },
+                          this,
+                        ),
+                      ],
+                    },
+                    void 0,
+                    true,
+                    {
+                      fileName: "[project]/src/components/nav/nav-bar.tsx",
+                      lineNumber: 60,
+                      columnNumber: 7,
+                    },
+                    this,
+                  ),
+                ],
+              },
+              void 0,
+              true,
+              {
+                fileName: "[project]/src/components/nav/nav-bar.tsx",
+                lineNumber: 44,
+                columnNumber: 5,
+              },
+              this,
+            ),
+          },
+          void 0,
+          false,
+          {
             fileName: "[project]/src/components/nav/nav-bar.tsx",
-            lineNumber: 44,
-            columnNumber: 5
-        }, this)
-    }, void 0, false, {
-        fileName: "[project]/src/components/nav/nav-bar.tsx",
-        lineNumber: 42,
-        columnNumber: 5
-    }, this));
-}
-}),
-"[project]/src/components/ui/separator.tsx [app-rsc] (client reference proxy) <module evaluation>", ((__turbopack_context__) => {
-"use strict";
+            lineNumber: 42,
+            columnNumber: 5,
+          },
+          this,
+        )
+      );
+    }
+  },
+  "[project]/src/components/ui/separator.tsx [app-rsc] (client reference proxy) <module evaluation>",
+  (__turbopack_context__) => {
+    "use strict";
 
-// This file is generated by next-core EcmascriptClientReferenceModule.
-__turbopack_context__.s([
-    "Separator",
-    ()=>Separator
-]);
-var __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$server$2f$route$2d$modules$2f$app$2d$page$2f$vendored$2f$rsc$2f$react$2d$server$2d$dom$2d$turbopack$2d$server$2e$js__$5b$app$2d$rsc$5d$__$28$ecmascript$29$__ = __turbopack_context__.i("[project]/node_modules/next/dist/server/route-modules/app-page/vendored/rsc/react-server-dom-turbopack-server.js [app-rsc] (ecmascript)");
-;
-const Separator = (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$server$2f$route$2d$modules$2f$app$2d$page$2f$vendored$2f$rsc$2f$react$2d$server$2d$dom$2d$turbopack$2d$server$2e$js__$5b$app$2d$rsc$5d$__$28$ecmascript$29$__["registerClientReference"])(function() {
-    throw new Error("Attempted to call Separator() from the server but Separator is on the client. It's not possible to invoke a client function from the server, it can only be rendered as a Component or passed to props of a Client Component.");
-}, "[project]/src/components/ui/separator.tsx <module evaluation>", "Separator");
-}),
-"[project]/src/components/ui/separator.tsx [app-rsc] (client reference proxy)", ((__turbopack_context__) => {
-"use strict";
+    // This file is generated by next-core EcmascriptClientReferenceModule.
+    __turbopack_context__.s(["Separator", () => Separator]);
+    var __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$server$2f$route$2d$modules$2f$app$2d$page$2f$vendored$2f$rsc$2f$react$2d$server$2d$dom$2d$turbopack$2d$server$2e$js__$5b$app$2d$rsc$5d$__$28$ecmascript$29$__ =
+      __turbopack_context__.i(
+        "[project]/node_modules/next/dist/server/route-modules/app-page/vendored/rsc/react-server-dom-turbopack-server.js [app-rsc] (ecmascript)",
+      );
+    const Separator = (0,
+    __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$server$2f$route$2d$modules$2f$app$2d$page$2f$vendored$2f$rsc$2f$react$2d$server$2d$dom$2d$turbopack$2d$server$2e$js__$5b$app$2d$rsc$5d$__$28$ecmascript$29$__[
+      "registerClientReference"
+    ])(
+      function () {
+        throw new Error(
+          "Attempted to call Separator() from the server but Separator is on the client. It's not possible to invoke a client function from the server, it can only be rendered as a Component or passed to props of a Client Component.",
+        );
+      },
+      "[project]/src/components/ui/separator.tsx <module evaluation>",
+      "Separator",
+    );
+  },
+  "[project]/src/components/ui/separator.tsx [app-rsc] (client reference proxy)",
+  (__turbopack_context__) => {
+    "use strict";
 
-// This file is generated by next-core EcmascriptClientReferenceModule.
-__turbopack_context__.s([
-    "Separator",
-    ()=>Separator
-]);
-var __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$server$2f$route$2d$modules$2f$app$2d$page$2f$vendored$2f$rsc$2f$react$2d$server$2d$dom$2d$turbopack$2d$server$2e$js__$5b$app$2d$rsc$5d$__$28$ecmascript$29$__ = __turbopack_context__.i("[project]/node_modules/next/dist/server/route-modules/app-page/vendored/rsc/react-server-dom-turbopack-server.js [app-rsc] (ecmascript)");
-;
-const Separator = (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$server$2f$route$2d$modules$2f$app$2d$page$2f$vendored$2f$rsc$2f$react$2d$server$2d$dom$2d$turbopack$2d$server$2e$js__$5b$app$2d$rsc$5d$__$28$ecmascript$29$__["registerClientReference"])(function() {
-    throw new Error("Attempted to call Separator() from the server but Separator is on the client. It's not possible to invoke a client function from the server, it can only be rendered as a Component or passed to props of a Client Component.");
-}, "[project]/src/components/ui/separator.tsx", "Separator");
-}),
-"[project]/src/components/ui/separator.tsx [app-rsc] (ecmascript)", ((__turbopack_context__) => {
-"use strict";
+    // This file is generated by next-core EcmascriptClientReferenceModule.
+    __turbopack_context__.s(["Separator", () => Separator]);
+    var __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$server$2f$route$2d$modules$2f$app$2d$page$2f$vendored$2f$rsc$2f$react$2d$server$2d$dom$2d$turbopack$2d$server$2e$js__$5b$app$2d$rsc$5d$__$28$ecmascript$29$__ =
+      __turbopack_context__.i(
+        "[project]/node_modules/next/dist/server/route-modules/app-page/vendored/rsc/react-server-dom-turbopack-server.js [app-rsc] (ecmascript)",
+      );
+    const Separator = (0,
+    __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$server$2f$route$2d$modules$2f$app$2d$page$2f$vendored$2f$rsc$2f$react$2d$server$2d$dom$2d$turbopack$2d$server$2e$js__$5b$app$2d$rsc$5d$__$28$ecmascript$29$__[
+      "registerClientReference"
+    ])(
+      function () {
+        throw new Error(
+          "Attempted to call Separator() from the server but Separator is on the client. It's not possible to invoke a client function from the server, it can only be rendered as a Component or passed to props of a Client Component.",
+        );
+      },
+      "[project]/src/components/ui/separator.tsx",
+      "Separator",
+    );
+  },
+  "[project]/src/components/ui/separator.tsx [app-rsc] (ecmascript)",
+  (__turbopack_context__) => {
+    "use strict";
 
-var __TURBOPACK__imported__module__$5b$project$5d2f$src$2f$components$2f$ui$2f$separator$2e$tsx__$5b$app$2d$rsc$5d$__$28$client__reference__proxy$29$__$3c$module__evaluation$3e$__ = __turbopack_context__.i("[project]/src/components/ui/separator.tsx [app-rsc] (client reference proxy) <module evaluation>");
-var __TURBOPACK__imported__module__$5b$project$5d2f$src$2f$components$2f$ui$2f$separator$2e$tsx__$5b$app$2d$rsc$5d$__$28$client__reference__proxy$29$__ = __turbopack_context__.i("[project]/src/components/ui/separator.tsx [app-rsc] (client reference proxy)");
-;
-__turbopack_context__.n(__TURBOPACK__imported__module__$5b$project$5d2f$src$2f$components$2f$ui$2f$separator$2e$tsx__$5b$app$2d$rsc$5d$__$28$client__reference__proxy$29$__);
-}),
-"[project]/src/assets/svg/logo.tsx [app-rsc] (ecmascript)", ((__turbopack_context__) => {
-"use strict";
+    var __TURBOPACK__imported__module__$5b$project$5d2f$src$2f$components$2f$ui$2f$separator$2e$tsx__$5b$app$2d$rsc$5d$__$28$client__reference__proxy$29$__$3c$module__evaluation$3e$__ =
+      __turbopack_context__.i(
+        "[project]/src/components/ui/separator.tsx [app-rsc] (client reference proxy) <module evaluation>",
+      );
+    var __TURBOPACK__imported__module__$5b$project$5d2f$src$2f$components$2f$ui$2f$separator$2e$tsx__$5b$app$2d$rsc$5d$__$28$client__reference__proxy$29$__ =
+      __turbopack_context__.i(
+        "[project]/src/components/ui/separator.tsx [app-rsc] (client reference proxy)",
+      );
+    __turbopack_context__.n(
+      __TURBOPACK__imported__module__$5b$project$5d2f$src$2f$components$2f$ui$2f$separator$2e$tsx__$5b$app$2d$rsc$5d$__$28$client__reference__proxy$29$__,
+    );
+  },
+  "[project]/src/assets/svg/logo.tsx [app-rsc] (ecmascript)",
+  (__turbopack_context__) => {
+    "use strict";
 
-// React Imports
-__turbopack_context__.s([
-    "default",
-    ()=>__TURBOPACK__default__export__
-]);
-var __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$server$2f$route$2d$modules$2f$app$2d$page$2f$vendored$2f$rsc$2f$react$2d$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$rsc$5d$__$28$ecmascript$29$__ = __turbopack_context__.i("[project]/node_modules/next/dist/server/route-modules/app-page/vendored/rsc/react-jsx-dev-runtime.js [app-rsc] (ecmascript)");
-;
-const Logo = (props)=>{
-    return /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$server$2f$route$2d$modules$2f$app$2d$page$2f$vendored$2f$rsc$2f$react$2d$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$rsc$5d$__$28$ecmascript$29$__["jsxDEV"])("svg", {
-        width: "1em",
-        height: "1em",
-        viewBox: "0 0 328 329",
-        fill: "none",
-        xmlns: "http://www.w3.org/2000/svg",
-        ...props,
-        children: [
-            /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$server$2f$route$2d$modules$2f$app$2d$page$2f$vendored$2f$rsc$2f$react$2d$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$rsc$5d$__$28$ecmascript$29$__["jsxDEV"])("rect", {
+    // React Imports
+    __turbopack_context__.s(["default", () => __TURBOPACK__default__export__]);
+    var __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$server$2f$route$2d$modules$2f$app$2d$page$2f$vendored$2f$rsc$2f$react$2d$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$rsc$5d$__$28$ecmascript$29$__ =
+      __turbopack_context__.i(
+        "[project]/node_modules/next/dist/server/route-modules/app-page/vendored/rsc/react-jsx-dev-runtime.js [app-rsc] (ecmascript)",
+      );
+    const Logo = (props) => {
+      return /*#__PURE__*/ (0,
+      __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$server$2f$route$2d$modules$2f$app$2d$page$2f$vendored$2f$rsc$2f$react$2d$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$rsc$5d$__$28$ecmascript$29$__[
+        "jsxDEV"
+      ])(
+        "svg",
+        {
+          width: "1em",
+          height: "1em",
+          viewBox: "0 0 328 329",
+          fill: "none",
+          xmlns: "http://www.w3.org/2000/svg",
+          ...props,
+          children: [
+            /*#__PURE__*/ (0,
+            __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$server$2f$route$2d$modules$2f$app$2d$page$2f$vendored$2f$rsc$2f$react$2d$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$rsc$5d$__$28$ecmascript$29$__[
+              "jsxDEV"
+            ])(
+              "rect",
+              {
                 y: "0.5",
                 width: "328",
                 height: "328",
                 rx: "164",
                 fill: "black",
-                className: "dark:fill-white"
-            }, void 0, false, {
+                className: "dark:fill-white",
+              },
+              void 0,
+              false,
+              {
                 fileName: "[project]/src/assets/svg/logo.tsx",
                 lineNumber: 7,
-                columnNumber: 7
-            }, ("TURBOPACK compile-time value", void 0)),
-            /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$server$2f$route$2d$modules$2f$app$2d$page$2f$vendored$2f$rsc$2f$react$2d$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$rsc$5d$__$28$ecmascript$29$__["jsxDEV"])("path", {
+                columnNumber: 7,
+              },
+              ("TURBOPACK compile-time value", void 0),
+            ),
+            /*#__PURE__*/ (0,
+            __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$server$2f$route$2d$modules$2f$app$2d$page$2f$vendored$2f$rsc$2f$react$2d$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$rsc$5d$__$28$ecmascript$29$__[
+              "jsxDEV"
+            ])(
+              "path",
+              {
                 d: "M165.018 72.3008V132.771C165.018 152.653 148.9 168.771 129.018 168.771H70.2288",
                 stroke: "white",
                 strokeWidth: "20",
-                className: "dark:stroke-black"
-            }, void 0, false, {
+                className: "dark:stroke-black",
+              },
+              void 0,
+              false,
+              {
                 fileName: "[project]/src/assets/svg/logo.tsx",
                 lineNumber: 8,
-                columnNumber: 7
-            }, ("TURBOPACK compile-time value", void 0)),
-            /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$server$2f$route$2d$modules$2f$app$2d$page$2f$vendored$2f$rsc$2f$react$2d$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$rsc$5d$__$28$ecmascript$29$__["jsxDEV"])("path", {
+                columnNumber: 7,
+              },
+              ("TURBOPACK compile-time value", void 0),
+            ),
+            /*#__PURE__*/ (0,
+            __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$server$2f$route$2d$modules$2f$app$2d$page$2f$vendored$2f$rsc$2f$react$2d$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$rsc$5d$__$28$ecmascript$29$__[
+              "jsxDEV"
+            ])(
+              "path",
+              {
                 d: "M166.627 265.241L166.627 204.771C166.627 184.889 182.744 168.771 202.627 168.771L261.416 168.771",
                 stroke: "white",
                 strokeWidth: "20",
-                className: "dark:stroke-black"
-            }, void 0, false, {
+                className: "dark:stroke-black",
+              },
+              void 0,
+              false,
+              {
                 fileName: "[project]/src/assets/svg/logo.tsx",
                 lineNumber: 14,
-                columnNumber: 7
-            }, ("TURBOPACK compile-time value", void 0)),
-            /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$server$2f$route$2d$modules$2f$app$2d$page$2f$vendored$2f$rsc$2f$react$2d$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$rsc$5d$__$28$ecmascript$29$__["jsxDEV"])("line", {
+                columnNumber: 7,
+              },
+              ("TURBOPACK compile-time value", void 0),
+            ),
+            /*#__PURE__*/ (0,
+            __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$server$2f$route$2d$modules$2f$app$2d$page$2f$vendored$2f$rsc$2f$react$2d$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$rsc$5d$__$28$ecmascript$29$__[
+              "jsxDEV"
+            ])(
+              "line",
+              {
                 x1: "238.136",
                 y1: "98.8184",
                 x2: "196.76",
                 y2: "139.707",
                 stroke: "white",
                 strokeWidth: "20",
-                className: "dark:stroke-black"
-            }, void 0, false, {
+                className: "dark:stroke-black",
+              },
+              void 0,
+              false,
+              {
                 fileName: "[project]/src/assets/svg/logo.tsx",
                 lineNumber: 20,
-                columnNumber: 7
-            }, ("TURBOPACK compile-time value", void 0)),
-            /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$server$2f$route$2d$modules$2f$app$2d$page$2f$vendored$2f$rsc$2f$react$2d$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$rsc$5d$__$28$ecmascript$29$__["jsxDEV"])("line", {
+                columnNumber: 7,
+              },
+              ("TURBOPACK compile-time value", void 0),
+            ),
+            /*#__PURE__*/ (0,
+            __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$server$2f$route$2d$modules$2f$app$2d$page$2f$vendored$2f$rsc$2f$react$2d$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$rsc$5d$__$28$ecmascript$29$__[
+              "jsxDEV"
+            ])(
+              "line",
+              {
                 x1: "135.688",
                 y1: "200.957",
                 x2: "94.3128",
                 y2: "241.845",
                 stroke: "white",
                 strokeWidth: "20",
-                className: "dark:stroke-black"
-            }, void 0, false, {
+                className: "dark:stroke-black",
+              },
+              void 0,
+              false,
+              {
                 fileName: "[project]/src/assets/svg/logo.tsx",
                 lineNumber: 29,
-                columnNumber: 7
-            }, ("TURBOPACK compile-time value", void 0)),
-            /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$server$2f$route$2d$modules$2f$app$2d$page$2f$vendored$2f$rsc$2f$react$2d$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$rsc$5d$__$28$ecmascript$29$__["jsxDEV"])("line", {
+                columnNumber: 7,
+              },
+              ("TURBOPACK compile-time value", void 0),
+            ),
+            /*#__PURE__*/ (0,
+            __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$server$2f$route$2d$modules$2f$app$2d$page$2f$vendored$2f$rsc$2f$react$2d$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$rsc$5d$__$28$ecmascript$29$__[
+              "jsxDEV"
+            ])(
+              "line",
+              {
                 x1: "133.689",
                 y1: "137.524",
                 x2: "92.5566",
                 y2: "96.3914",
                 stroke: "white",
                 strokeWidth: "20",
-                className: "dark:stroke-black"
-            }, void 0, false, {
+                className: "dark:stroke-black",
+              },
+              void 0,
+              false,
+              {
                 fileName: "[project]/src/assets/svg/logo.tsx",
                 lineNumber: 38,
-                columnNumber: 7
-            }, ("TURBOPACK compile-time value", void 0)),
-            /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$server$2f$route$2d$modules$2f$app$2d$page$2f$vendored$2f$rsc$2f$react$2d$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$rsc$5d$__$28$ecmascript$29$__["jsxDEV"])("line", {
+                columnNumber: 7,
+              },
+              ("TURBOPACK compile-time value", void 0),
+            ),
+            /*#__PURE__*/ (0,
+            __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$server$2f$route$2d$modules$2f$app$2d$page$2f$vendored$2f$rsc$2f$react$2d$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$rsc$5d$__$28$ecmascript$29$__[
+              "jsxDEV"
+            ])(
+              "line",
+              {
                 x1: "237.679",
                 y1: "241.803",
                 x2: "196.547",
                 y2: "200.671",
                 stroke: "white",
                 strokeWidth: "20",
-                className: "dark:stroke-black"
-            }, void 0, false, {
+                className: "dark:stroke-black",
+              },
+              void 0,
+              false,
+              {
                 fileName: "[project]/src/assets/svg/logo.tsx",
                 lineNumber: 47,
-                columnNumber: 7
-            }, ("TURBOPACK compile-time value", void 0))
-        ]
-    }, void 0, true, {
-        fileName: "[project]/src/assets/svg/logo.tsx",
-        lineNumber: 6,
-        columnNumber: 5
-    }, ("TURBOPACK compile-time value", void 0));
-};
-const __TURBOPACK__default__export__ = Logo;
-}),
-"[project]/src/lib/utils.ts [app-rsc] (ecmascript)", ((__turbopack_context__) => {
-"use strict";
+                columnNumber: 7,
+              },
+              ("TURBOPACK compile-time value", void 0),
+            ),
+          ],
+        },
+        void 0,
+        true,
+        {
+          fileName: "[project]/src/assets/svg/logo.tsx",
+          lineNumber: 6,
+          columnNumber: 5,
+        },
+        ("TURBOPACK compile-time value", void 0),
+      );
+    };
+    const __TURBOPACK__default__export__ = Logo;
+  },
+  "[project]/src/lib/utils.ts [app-rsc] (ecmascript)",
+  (__turbopack_context__) => {
+    "use strict";
 
-__turbopack_context__.s([
-    "cn",
-    ()=>cn
-]);
-var __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$clsx$2f$dist$2f$clsx$2e$mjs__$5b$app$2d$rsc$5d$__$28$ecmascript$29$__ = __turbopack_context__.i("[project]/node_modules/clsx/dist/clsx.mjs [app-rsc] (ecmascript)");
-var __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$tailwind$2d$merge$2f$dist$2f$bundle$2d$mjs$2e$mjs__$5b$app$2d$rsc$5d$__$28$ecmascript$29$__ = __turbopack_context__.i("[project]/node_modules/tailwind-merge/dist/bundle-mjs.mjs [app-rsc] (ecmascript)");
-;
-;
-function cn(...inputs) {
-    return (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$tailwind$2d$merge$2f$dist$2f$bundle$2d$mjs$2e$mjs__$5b$app$2d$rsc$5d$__$28$ecmascript$29$__["twMerge"])((0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$clsx$2f$dist$2f$clsx$2e$mjs__$5b$app$2d$rsc$5d$__$28$ecmascript$29$__["clsx"])(inputs));
-}
-}),
-"[project]/src/components/shadcn-studio/logo.tsx [app-rsc] (ecmascript)", ((__turbopack_context__) => {
-"use strict";
+    __turbopack_context__.s(["cn", () => cn]);
+    var __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$clsx$2f$dist$2f$clsx$2e$mjs__$5b$app$2d$rsc$5d$__$28$ecmascript$29$__ =
+      __turbopack_context__.i(
+        "[project]/node_modules/clsx/dist/clsx.mjs [app-rsc] (ecmascript)",
+      );
+    var __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$tailwind$2d$merge$2f$dist$2f$bundle$2d$mjs$2e$mjs__$5b$app$2d$rsc$5d$__$28$ecmascript$29$__ =
+      __turbopack_context__.i(
+        "[project]/node_modules/tailwind-merge/dist/bundle-mjs.mjs [app-rsc] (ecmascript)",
+      );
+    function cn(...inputs) {
+      return (0,
+      __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$tailwind$2d$merge$2f$dist$2f$bundle$2d$mjs$2e$mjs__$5b$app$2d$rsc$5d$__$28$ecmascript$29$__[
+        "twMerge"
+      ])(
+        (0,
+        __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$clsx$2f$dist$2f$clsx$2e$mjs__$5b$app$2d$rsc$5d$__$28$ecmascript$29$__[
+          "clsx"
+        ])(inputs),
+      );
+    }
+  },
+  "[project]/src/components/shadcn-studio/logo.tsx [app-rsc] (ecmascript)",
+  (__turbopack_context__) => {
+    "use strict";
 
-// SVG Imports
-__turbopack_context__.s([
-    "default",
-    ()=>__TURBOPACK__default__export__
-]);
-var __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$server$2f$route$2d$modules$2f$app$2d$page$2f$vendored$2f$rsc$2f$react$2d$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$rsc$5d$__$28$ecmascript$29$__ = __turbopack_context__.i("[project]/node_modules/next/dist/server/route-modules/app-page/vendored/rsc/react-jsx-dev-runtime.js [app-rsc] (ecmascript)");
-var __TURBOPACK__imported__module__$5b$project$5d2f$src$2f$assets$2f$svg$2f$logo$2e$tsx__$5b$app$2d$rsc$5d$__$28$ecmascript$29$__ = __turbopack_context__.i("[project]/src/assets/svg/logo.tsx [app-rsc] (ecmascript)");
-// Util Imports
-var __TURBOPACK__imported__module__$5b$project$5d2f$src$2f$lib$2f$utils$2e$ts__$5b$app$2d$rsc$5d$__$28$ecmascript$29$__ = __turbopack_context__.i("[project]/src/lib/utils.ts [app-rsc] (ecmascript)");
-;
-;
-;
-const Logo = ({ className })=>{
-    return /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$server$2f$route$2d$modules$2f$app$2d$page$2f$vendored$2f$rsc$2f$react$2d$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$rsc$5d$__$28$ecmascript$29$__["jsxDEV"])("div", {
-        className: (0, __TURBOPACK__imported__module__$5b$project$5d2f$src$2f$lib$2f$utils$2e$ts__$5b$app$2d$rsc$5d$__$28$ecmascript$29$__["cn"])('flex items-center gap-2.5', className),
-        children: [
-            /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$server$2f$route$2d$modules$2f$app$2d$page$2f$vendored$2f$rsc$2f$react$2d$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$rsc$5d$__$28$ecmascript$29$__["jsxDEV"])(__TURBOPACK__imported__module__$5b$project$5d2f$src$2f$assets$2f$svg$2f$logo$2e$tsx__$5b$app$2d$rsc$5d$__$28$ecmascript$29$__["default"], {
-                className: "size-8.5"
-            }, void 0, false, {
+    // SVG Imports
+    __turbopack_context__.s(["default", () => __TURBOPACK__default__export__]);
+    var __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$server$2f$route$2d$modules$2f$app$2d$page$2f$vendored$2f$rsc$2f$react$2d$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$rsc$5d$__$28$ecmascript$29$__ =
+      __turbopack_context__.i(
+        "[project]/node_modules/next/dist/server/route-modules/app-page/vendored/rsc/react-jsx-dev-runtime.js [app-rsc] (ecmascript)",
+      );
+    var __TURBOPACK__imported__module__$5b$project$5d2f$src$2f$assets$2f$svg$2f$logo$2e$tsx__$5b$app$2d$rsc$5d$__$28$ecmascript$29$__ =
+      __turbopack_context__.i(
+        "[project]/src/assets/svg/logo.tsx [app-rsc] (ecmascript)",
+      );
+    // Util Imports
+    var __TURBOPACK__imported__module__$5b$project$5d2f$src$2f$lib$2f$utils$2e$ts__$5b$app$2d$rsc$5d$__$28$ecmascript$29$__ =
+      __turbopack_context__.i(
+        "[project]/src/lib/utils.ts [app-rsc] (ecmascript)",
+      );
+    const Logo = ({ className }) => {
+      return /*#__PURE__*/ (0,
+      __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$server$2f$route$2d$modules$2f$app$2d$page$2f$vendored$2f$rsc$2f$react$2d$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$rsc$5d$__$28$ecmascript$29$__[
+        "jsxDEV"
+      ])(
+        "div",
+        {
+          className: (0,
+          __TURBOPACK__imported__module__$5b$project$5d2f$src$2f$lib$2f$utils$2e$ts__$5b$app$2d$rsc$5d$__$28$ecmascript$29$__[
+            "cn"
+          ])("flex items-center gap-2.5", className),
+          children: [
+            /*#__PURE__*/ (0,
+            __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$server$2f$route$2d$modules$2f$app$2d$page$2f$vendored$2f$rsc$2f$react$2d$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$rsc$5d$__$28$ecmascript$29$__[
+              "jsxDEV"
+            ])(
+              __TURBOPACK__imported__module__$5b$project$5d2f$src$2f$assets$2f$svg$2f$logo$2e$tsx__$5b$app$2d$rsc$5d$__$28$ecmascript$29$__[
+                "default"
+              ],
+              {
+                className: "size-8.5",
+              },
+              void 0,
+              false,
+              {
                 fileName: "[project]/src/components/shadcn-studio/logo.tsx",
                 lineNumber: 11,
-                columnNumber: 7
-            }, ("TURBOPACK compile-time value", void 0)),
-            /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$server$2f$route$2d$modules$2f$app$2d$page$2f$vendored$2f$rsc$2f$react$2d$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$rsc$5d$__$28$ecmascript$29$__["jsxDEV"])("span", {
+                columnNumber: 7,
+              },
+              ("TURBOPACK compile-time value", void 0),
+            ),
+            /*#__PURE__*/ (0,
+            __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$server$2f$route$2d$modules$2f$app$2d$page$2f$vendored$2f$rsc$2f$react$2d$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$rsc$5d$__$28$ecmascript$29$__[
+              "jsxDEV"
+            ])(
+              "span",
+              {
                 className: "text-xl font-semibold",
-                children: "shadcn/studio"
-            }, void 0, false, {
+                children: "shadcn/studio",
+              },
+              void 0,
+              false,
+              {
                 fileName: "[project]/src/components/shadcn-studio/logo.tsx",
                 lineNumber: 12,
-                columnNumber: 7
-            }, ("TURBOPACK compile-time value", void 0))
-        ]
-    }, void 0, true, {
-        fileName: "[project]/src/components/shadcn-studio/logo.tsx",
-        lineNumber: 10,
-        columnNumber: 5
-    }, ("TURBOPACK compile-time value", void 0));
-};
-const __TURBOPACK__default__export__ = Logo;
-}),
-"[project]/src/components/shadcn-studio/blocks/footer-component-01/footer-component-01.tsx [app-rsc] (ecmascript)", ((__turbopack_context__) => {
-"use strict";
+                columnNumber: 7,
+              },
+              ("TURBOPACK compile-time value", void 0),
+            ),
+          ],
+        },
+        void 0,
+        true,
+        {
+          fileName: "[project]/src/components/shadcn-studio/logo.tsx",
+          lineNumber: 10,
+          columnNumber: 5,
+        },
+        ("TURBOPACK compile-time value", void 0),
+      );
+    };
+    const __TURBOPACK__default__export__ = Logo;
+  },
+  "[project]/src/components/shadcn-studio/blocks/footer-component-01/footer-component-01.tsx [app-rsc] (ecmascript)",
+  (__turbopack_context__) => {
+    "use strict";
 
-__turbopack_context__.s([
-    "default",
-    ()=>__TURBOPACK__default__export__
-]);
-var __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$server$2f$route$2d$modules$2f$app$2d$page$2f$vendored$2f$rsc$2f$react$2d$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$rsc$5d$__$28$ecmascript$29$__ = __turbopack_context__.i("[project]/node_modules/next/dist/server/route-modules/app-page/vendored/rsc/react-jsx-dev-runtime.js [app-rsc] (ecmascript)");
-var __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$lucide$2d$react$2f$dist$2f$esm$2f$icons$2f$facebook$2e$js__$5b$app$2d$rsc$5d$__$28$ecmascript$29$__$3c$export__default__as__FacebookIcon$3e$__ = __turbopack_context__.i("[project]/node_modules/lucide-react/dist/esm/icons/facebook.js [app-rsc] (ecmascript) <export default as FacebookIcon>");
-var __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$lucide$2d$react$2f$dist$2f$esm$2f$icons$2f$instagram$2e$js__$5b$app$2d$rsc$5d$__$28$ecmascript$29$__$3c$export__default__as__InstagramIcon$3e$__ = __turbopack_context__.i("[project]/node_modules/lucide-react/dist/esm/icons/instagram.js [app-rsc] (ecmascript) <export default as InstagramIcon>");
-var __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$lucide$2d$react$2f$dist$2f$esm$2f$icons$2f$twitter$2e$js__$5b$app$2d$rsc$5d$__$28$ecmascript$29$__$3c$export__default__as__TwitterIcon$3e$__ = __turbopack_context__.i("[project]/node_modules/lucide-react/dist/esm/icons/twitter.js [app-rsc] (ecmascript) <export default as TwitterIcon>");
-var __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$lucide$2d$react$2f$dist$2f$esm$2f$icons$2f$youtube$2e$js__$5b$app$2d$rsc$5d$__$28$ecmascript$29$__$3c$export__default__as__YoutubeIcon$3e$__ = __turbopack_context__.i("[project]/node_modules/lucide-react/dist/esm/icons/youtube.js [app-rsc] (ecmascript) <export default as YoutubeIcon>");
-var __TURBOPACK__imported__module__$5b$project$5d2f$src$2f$components$2f$ui$2f$separator$2e$tsx__$5b$app$2d$rsc$5d$__$28$ecmascript$29$__ = __turbopack_context__.i("[project]/src/components/ui/separator.tsx [app-rsc] (ecmascript)");
-var __TURBOPACK__imported__module__$5b$project$5d2f$src$2f$components$2f$shadcn$2d$studio$2f$logo$2e$tsx__$5b$app$2d$rsc$5d$__$28$ecmascript$29$__ = __turbopack_context__.i("[project]/src/components/shadcn-studio/logo.tsx [app-rsc] (ecmascript)");
-;
-;
-;
-;
-const Footer = ()=>{
-    return /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$server$2f$route$2d$modules$2f$app$2d$page$2f$vendored$2f$rsc$2f$react$2d$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$rsc$5d$__$28$ecmascript$29$__["jsxDEV"])("footer", {
-        children: [
-            /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$server$2f$route$2d$modules$2f$app$2d$page$2f$vendored$2f$rsc$2f$react$2d$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$rsc$5d$__$28$ecmascript$29$__["jsxDEV"])("div", {
-                className: "mx-auto flex max-w-7xl items-center justify-between gap-3 px-4 py-4 max-md:flex-col sm:px-6 sm:py-6 md:gap-6 md:py-8",
+    __turbopack_context__.s(["default", () => __TURBOPACK__default__export__]);
+    var __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$server$2f$route$2d$modules$2f$app$2d$page$2f$vendored$2f$rsc$2f$react$2d$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$rsc$5d$__$28$ecmascript$29$__ =
+      __turbopack_context__.i(
+        "[project]/node_modules/next/dist/server/route-modules/app-page/vendored/rsc/react-jsx-dev-runtime.js [app-rsc] (ecmascript)",
+      );
+    var __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$lucide$2d$react$2f$dist$2f$esm$2f$icons$2f$facebook$2e$js__$5b$app$2d$rsc$5d$__$28$ecmascript$29$__$3c$export__default__as__FacebookIcon$3e$__ =
+      __turbopack_context__.i(
+        "[project]/node_modules/lucide-react/dist/esm/icons/facebook.js [app-rsc] (ecmascript) <export default as FacebookIcon>",
+      );
+    var __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$lucide$2d$react$2f$dist$2f$esm$2f$icons$2f$instagram$2e$js__$5b$app$2d$rsc$5d$__$28$ecmascript$29$__$3c$export__default__as__InstagramIcon$3e$__ =
+      __turbopack_context__.i(
+        "[project]/node_modules/lucide-react/dist/esm/icons/instagram.js [app-rsc] (ecmascript) <export default as InstagramIcon>",
+      );
+    var __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$lucide$2d$react$2f$dist$2f$esm$2f$icons$2f$twitter$2e$js__$5b$app$2d$rsc$5d$__$28$ecmascript$29$__$3c$export__default__as__TwitterIcon$3e$__ =
+      __turbopack_context__.i(
+        "[project]/node_modules/lucide-react/dist/esm/icons/twitter.js [app-rsc] (ecmascript) <export default as TwitterIcon>",
+      );
+    var __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$lucide$2d$react$2f$dist$2f$esm$2f$icons$2f$youtube$2e$js__$5b$app$2d$rsc$5d$__$28$ecmascript$29$__$3c$export__default__as__YoutubeIcon$3e$__ =
+      __turbopack_context__.i(
+        "[project]/node_modules/lucide-react/dist/esm/icons/youtube.js [app-rsc] (ecmascript) <export default as YoutubeIcon>",
+      );
+    var __TURBOPACK__imported__module__$5b$project$5d2f$src$2f$components$2f$ui$2f$separator$2e$tsx__$5b$app$2d$rsc$5d$__$28$ecmascript$29$__ =
+      __turbopack_context__.i(
+        "[project]/src/components/ui/separator.tsx [app-rsc] (ecmascript)",
+      );
+    var __TURBOPACK__imported__module__$5b$project$5d2f$src$2f$components$2f$shadcn$2d$studio$2f$logo$2e$tsx__$5b$app$2d$rsc$5d$__$28$ecmascript$29$__ =
+      __turbopack_context__.i(
+        "[project]/src/components/shadcn-studio/logo.tsx [app-rsc] (ecmascript)",
+      );
+    const Footer = () => {
+      return /*#__PURE__*/ (0,
+      __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$server$2f$route$2d$modules$2f$app$2d$page$2f$vendored$2f$rsc$2f$react$2d$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$rsc$5d$__$28$ecmascript$29$__[
+        "jsxDEV"
+      ])(
+        "footer",
+        {
+          children: [
+            /*#__PURE__*/ (0,
+            __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$server$2f$route$2d$modules$2f$app$2d$page$2f$vendored$2f$rsc$2f$react$2d$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$rsc$5d$__$28$ecmascript$29$__[
+              "jsxDEV"
+            ])(
+              "div",
+              {
+                className:
+                  "mx-auto flex max-w-7xl items-center justify-between gap-3 px-4 py-4 max-md:flex-col sm:px-6 sm:py-6 md:gap-6 md:py-8",
                 children: [
-                    /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$server$2f$route$2d$modules$2f$app$2d$page$2f$vendored$2f$rsc$2f$react$2d$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$rsc$5d$__$28$ecmascript$29$__["jsxDEV"])("a", {
-                        href: "#",
-                        children: /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$server$2f$route$2d$modules$2f$app$2d$page$2f$vendored$2f$rsc$2f$react$2d$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$rsc$5d$__$28$ecmascript$29$__["jsxDEV"])("div", {
-                            className: "flex items-center gap-3",
-                            children: /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$server$2f$route$2d$modules$2f$app$2d$page$2f$vendored$2f$rsc$2f$react$2d$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$rsc$5d$__$28$ecmascript$29$__["jsxDEV"])(__TURBOPACK__imported__module__$5b$project$5d2f$src$2f$components$2f$shadcn$2d$studio$2f$logo$2e$tsx__$5b$app$2d$rsc$5d$__$28$ecmascript$29$__["default"], {
-                                className: "gap-3"
-                            }, void 0, false, {
-                                fileName: "[project]/src/components/shadcn-studio/blocks/footer-component-01/footer-component-01.tsx",
-                                lineNumber: 13,
-                                columnNumber: 13
-                            }, ("TURBOPACK compile-time value", void 0))
-                        }, void 0, false, {
-                            fileName: "[project]/src/components/shadcn-studio/blocks/footer-component-01/footer-component-01.tsx",
-                            lineNumber: 12,
-                            columnNumber: 11
-                        }, ("TURBOPACK compile-time value", void 0))
-                    }, void 0, false, {
-                        fileName: "[project]/src/components/shadcn-studio/blocks/footer-component-01/footer-component-01.tsx",
-                        lineNumber: 11,
-                        columnNumber: 9
-                    }, ("TURBOPACK compile-time value", void 0)),
-                    /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$server$2f$route$2d$modules$2f$app$2d$page$2f$vendored$2f$rsc$2f$react$2d$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$rsc$5d$__$28$ecmascript$29$__["jsxDEV"])("div", {
-                        className: "flex items-center gap-5 whitespace-nowrap",
-                        children: [
-                            /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$server$2f$route$2d$modules$2f$app$2d$page$2f$vendored$2f$rsc$2f$react$2d$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$rsc$5d$__$28$ecmascript$29$__["jsxDEV"])("a", {
-                                href: "#",
-                                children: "About"
-                            }, void 0, false, {
-                                fileName: "[project]/src/components/shadcn-studio/blocks/footer-component-01/footer-component-01.tsx",
-                                lineNumber: 18,
-                                columnNumber: 11
-                            }, ("TURBOPACK compile-time value", void 0)),
-                            /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$server$2f$route$2d$modules$2f$app$2d$page$2f$vendored$2f$rsc$2f$react$2d$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$rsc$5d$__$28$ecmascript$29$__["jsxDEV"])("a", {
-                                href: "#",
-                                children: "Features"
-                            }, void 0, false, {
-                                fileName: "[project]/src/components/shadcn-studio/blocks/footer-component-01/footer-component-01.tsx",
-                                lineNumber: 19,
-                                columnNumber: 11
-                            }, ("TURBOPACK compile-time value", void 0)),
-                            /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$server$2f$route$2d$modules$2f$app$2d$page$2f$vendored$2f$rsc$2f$react$2d$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$rsc$5d$__$28$ecmascript$29$__["jsxDEV"])("a", {
-                                href: "#",
-                                children: "Works"
-                            }, void 0, false, {
-                                fileName: "[project]/src/components/shadcn-studio/blocks/footer-component-01/footer-component-01.tsx",
-                                lineNumber: 20,
-                                columnNumber: 11
-                            }, ("TURBOPACK compile-time value", void 0)),
-                            /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$server$2f$route$2d$modules$2f$app$2d$page$2f$vendored$2f$rsc$2f$react$2d$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$rsc$5d$__$28$ecmascript$29$__["jsxDEV"])("a", {
-                                href: "#",
-                                children: "Career"
-                            }, void 0, false, {
-                                fileName: "[project]/src/components/shadcn-studio/blocks/footer-component-01/footer-component-01.tsx",
-                                lineNumber: 21,
-                                columnNumber: 11
-                            }, ("TURBOPACK compile-time value", void 0))
-                        ]
-                    }, void 0, true, {
-                        fileName: "[project]/src/components/shadcn-studio/blocks/footer-component-01/footer-component-01.tsx",
-                        lineNumber: 17,
-                        columnNumber: 9
-                    }, ("TURBOPACK compile-time value", void 0)),
-                    /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$server$2f$route$2d$modules$2f$app$2d$page$2f$vendored$2f$rsc$2f$react$2d$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$rsc$5d$__$28$ecmascript$29$__["jsxDEV"])("div", {
-                        className: "flex items-center gap-4",
-                        children: [
-                            /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$server$2f$route$2d$modules$2f$app$2d$page$2f$vendored$2f$rsc$2f$react$2d$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$rsc$5d$__$28$ecmascript$29$__["jsxDEV"])("a", {
-                                href: "#",
-                                children: /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$server$2f$route$2d$modules$2f$app$2d$page$2f$vendored$2f$rsc$2f$react$2d$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$rsc$5d$__$28$ecmascript$29$__["jsxDEV"])(__TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$lucide$2d$react$2f$dist$2f$esm$2f$icons$2f$facebook$2e$js__$5b$app$2d$rsc$5d$__$28$ecmascript$29$__$3c$export__default__as__FacebookIcon$3e$__["FacebookIcon"], {
-                                    className: "size-5"
-                                }, void 0, false, {
-                                    fileName: "[project]/src/components/shadcn-studio/blocks/footer-component-01/footer-component-01.tsx",
-                                    lineNumber: 26,
-                                    columnNumber: 13
-                                }, ("TURBOPACK compile-time value", void 0))
-                            }, void 0, false, {
-                                fileName: "[project]/src/components/shadcn-studio/blocks/footer-component-01/footer-component-01.tsx",
-                                lineNumber: 25,
-                                columnNumber: 11
-                            }, ("TURBOPACK compile-time value", void 0)),
-                            /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$server$2f$route$2d$modules$2f$app$2d$page$2f$vendored$2f$rsc$2f$react$2d$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$rsc$5d$__$28$ecmascript$29$__["jsxDEV"])("a", {
-                                href: "#",
-                                children: /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$server$2f$route$2d$modules$2f$app$2d$page$2f$vendored$2f$rsc$2f$react$2d$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$rsc$5d$__$28$ecmascript$29$__["jsxDEV"])(__TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$lucide$2d$react$2f$dist$2f$esm$2f$icons$2f$instagram$2e$js__$5b$app$2d$rsc$5d$__$28$ecmascript$29$__$3c$export__default__as__InstagramIcon$3e$__["InstagramIcon"], {
-                                    className: "size-5"
-                                }, void 0, false, {
-                                    fileName: "[project]/src/components/shadcn-studio/blocks/footer-component-01/footer-component-01.tsx",
-                                    lineNumber: 29,
-                                    columnNumber: 13
-                                }, ("TURBOPACK compile-time value", void 0))
-                            }, void 0, false, {
-                                fileName: "[project]/src/components/shadcn-studio/blocks/footer-component-01/footer-component-01.tsx",
-                                lineNumber: 28,
-                                columnNumber: 11
-                            }, ("TURBOPACK compile-time value", void 0)),
-                            /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$server$2f$route$2d$modules$2f$app$2d$page$2f$vendored$2f$rsc$2f$react$2d$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$rsc$5d$__$28$ecmascript$29$__["jsxDEV"])("a", {
-                                href: "#",
-                                children: /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$server$2f$route$2d$modules$2f$app$2d$page$2f$vendored$2f$rsc$2f$react$2d$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$rsc$5d$__$28$ecmascript$29$__["jsxDEV"])(__TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$lucide$2d$react$2f$dist$2f$esm$2f$icons$2f$twitter$2e$js__$5b$app$2d$rsc$5d$__$28$ecmascript$29$__$3c$export__default__as__TwitterIcon$3e$__["TwitterIcon"], {
-                                    className: "size-5"
-                                }, void 0, false, {
-                                    fileName: "[project]/src/components/shadcn-studio/blocks/footer-component-01/footer-component-01.tsx",
-                                    lineNumber: 32,
-                                    columnNumber: 13
-                                }, ("TURBOPACK compile-time value", void 0))
-                            }, void 0, false, {
-                                fileName: "[project]/src/components/shadcn-studio/blocks/footer-component-01/footer-component-01.tsx",
-                                lineNumber: 31,
-                                columnNumber: 11
-                            }, ("TURBOPACK compile-time value", void 0)),
-                            /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$server$2f$route$2d$modules$2f$app$2d$page$2f$vendored$2f$rsc$2f$react$2d$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$rsc$5d$__$28$ecmascript$29$__["jsxDEV"])("a", {
-                                href: "#",
-                                children: /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$server$2f$route$2d$modules$2f$app$2d$page$2f$vendored$2f$rsc$2f$react$2d$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$rsc$5d$__$28$ecmascript$29$__["jsxDEV"])(__TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$lucide$2d$react$2f$dist$2f$esm$2f$icons$2f$youtube$2e$js__$5b$app$2d$rsc$5d$__$28$ecmascript$29$__$3c$export__default__as__YoutubeIcon$3e$__["YoutubeIcon"], {
-                                    className: "size-5"
-                                }, void 0, false, {
-                                    fileName: "[project]/src/components/shadcn-studio/blocks/footer-component-01/footer-component-01.tsx",
-                                    lineNumber: 35,
-                                    columnNumber: 13
-                                }, ("TURBOPACK compile-time value", void 0))
-                            }, void 0, false, {
-                                fileName: "[project]/src/components/shadcn-studio/blocks/footer-component-01/footer-component-01.tsx",
-                                lineNumber: 34,
-                                columnNumber: 11
-                            }, ("TURBOPACK compile-time value", void 0))
-                        ]
-                    }, void 0, true, {
-                        fileName: "[project]/src/components/shadcn-studio/blocks/footer-component-01/footer-component-01.tsx",
-                        lineNumber: 24,
-                        columnNumber: 9
-                    }, ("TURBOPACK compile-time value", void 0))
-                ]
-            }, void 0, true, {
-                fileName: "[project]/src/components/shadcn-studio/blocks/footer-component-01/footer-component-01.tsx",
+                  /*#__PURE__*/ (0,
+                  __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$server$2f$route$2d$modules$2f$app$2d$page$2f$vendored$2f$rsc$2f$react$2d$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$rsc$5d$__$28$ecmascript$29$__[
+                    "jsxDEV"
+                  ])(
+                    "a",
+                    {
+                      href: "#",
+                      children: /*#__PURE__*/ (0,
+                      __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$server$2f$route$2d$modules$2f$app$2d$page$2f$vendored$2f$rsc$2f$react$2d$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$rsc$5d$__$28$ecmascript$29$__[
+                        "jsxDEV"
+                      ])(
+                        "div",
+                        {
+                          className: "flex items-center gap-3",
+                          children: /*#__PURE__*/ (0,
+                          __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$server$2f$route$2d$modules$2f$app$2d$page$2f$vendored$2f$rsc$2f$react$2d$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$rsc$5d$__$28$ecmascript$29$__[
+                            "jsxDEV"
+                          ])(
+                            __TURBOPACK__imported__module__$5b$project$5d2f$src$2f$components$2f$shadcn$2d$studio$2f$logo$2e$tsx__$5b$app$2d$rsc$5d$__$28$ecmascript$29$__[
+                              "default"
+                            ],
+                            {
+                              className: "gap-3",
+                            },
+                            void 0,
+                            false,
+                            {
+                              fileName:
+                                "[project]/src/components/shadcn-studio/blocks/footer-component-01/footer-component-01.tsx",
+                              lineNumber: 13,
+                              columnNumber: 13,
+                            },
+                            ("TURBOPACK compile-time value", void 0),
+                          ),
+                        },
+                        void 0,
+                        false,
+                        {
+                          fileName:
+                            "[project]/src/components/shadcn-studio/blocks/footer-component-01/footer-component-01.tsx",
+                          lineNumber: 12,
+                          columnNumber: 11,
+                        },
+                        ("TURBOPACK compile-time value", void 0),
+                      ),
+                    },
+                    void 0,
+                    false,
+                    {
+                      fileName:
+                        "[project]/src/components/shadcn-studio/blocks/footer-component-01/footer-component-01.tsx",
+                      lineNumber: 11,
+                      columnNumber: 9,
+                    },
+                    ("TURBOPACK compile-time value", void 0),
+                  ),
+                  /*#__PURE__*/ (0,
+                  __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$server$2f$route$2d$modules$2f$app$2d$page$2f$vendored$2f$rsc$2f$react$2d$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$rsc$5d$__$28$ecmascript$29$__[
+                    "jsxDEV"
+                  ])(
+                    "div",
+                    {
+                      className: "flex items-center gap-5 whitespace-nowrap",
+                      children: [
+                        /*#__PURE__*/ (0,
+                        __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$server$2f$route$2d$modules$2f$app$2d$page$2f$vendored$2f$rsc$2f$react$2d$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$rsc$5d$__$28$ecmascript$29$__[
+                          "jsxDEV"
+                        ])(
+                          "a",
+                          {
+                            href: "#",
+                            children: "About",
+                          },
+                          void 0,
+                          false,
+                          {
+                            fileName:
+                              "[project]/src/components/shadcn-studio/blocks/footer-component-01/footer-component-01.tsx",
+                            lineNumber: 18,
+                            columnNumber: 11,
+                          },
+                          ("TURBOPACK compile-time value", void 0),
+                        ),
+                        /*#__PURE__*/ (0,
+                        __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$server$2f$route$2d$modules$2f$app$2d$page$2f$vendored$2f$rsc$2f$react$2d$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$rsc$5d$__$28$ecmascript$29$__[
+                          "jsxDEV"
+                        ])(
+                          "a",
+                          {
+                            href: "#",
+                            children: "Features",
+                          },
+                          void 0,
+                          false,
+                          {
+                            fileName:
+                              "[project]/src/components/shadcn-studio/blocks/footer-component-01/footer-component-01.tsx",
+                            lineNumber: 19,
+                            columnNumber: 11,
+                          },
+                          ("TURBOPACK compile-time value", void 0),
+                        ),
+                        /*#__PURE__*/ (0,
+                        __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$server$2f$route$2d$modules$2f$app$2d$page$2f$vendored$2f$rsc$2f$react$2d$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$rsc$5d$__$28$ecmascript$29$__[
+                          "jsxDEV"
+                        ])(
+                          "a",
+                          {
+                            href: "#",
+                            children: "Works",
+                          },
+                          void 0,
+                          false,
+                          {
+                            fileName:
+                              "[project]/src/components/shadcn-studio/blocks/footer-component-01/footer-component-01.tsx",
+                            lineNumber: 20,
+                            columnNumber: 11,
+                          },
+                          ("TURBOPACK compile-time value", void 0),
+                        ),
+                        /*#__PURE__*/ (0,
+                        __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$server$2f$route$2d$modules$2f$app$2d$page$2f$vendored$2f$rsc$2f$react$2d$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$rsc$5d$__$28$ecmascript$29$__[
+                          "jsxDEV"
+                        ])(
+                          "a",
+                          {
+                            href: "#",
+                            children: "Career",
+                          },
+                          void 0,
+                          false,
+                          {
+                            fileName:
+                              "[project]/src/components/shadcn-studio/blocks/footer-component-01/footer-component-01.tsx",
+                            lineNumber: 21,
+                            columnNumber: 11,
+                          },
+                          ("TURBOPACK compile-time value", void 0),
+                        ),
+                      ],
+                    },
+                    void 0,
+                    true,
+                    {
+                      fileName:
+                        "[project]/src/components/shadcn-studio/blocks/footer-component-01/footer-component-01.tsx",
+                      lineNumber: 17,
+                      columnNumber: 9,
+                    },
+                    ("TURBOPACK compile-time value", void 0),
+                  ),
+                  /*#__PURE__*/ (0,
+                  __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$server$2f$route$2d$modules$2f$app$2d$page$2f$vendored$2f$rsc$2f$react$2d$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$rsc$5d$__$28$ecmascript$29$__[
+                    "jsxDEV"
+                  ])(
+                    "div",
+                    {
+                      className: "flex items-center gap-4",
+                      children: [
+                        /*#__PURE__*/ (0,
+                        __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$server$2f$route$2d$modules$2f$app$2d$page$2f$vendored$2f$rsc$2f$react$2d$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$rsc$5d$__$28$ecmascript$29$__[
+                          "jsxDEV"
+                        ])(
+                          "a",
+                          {
+                            href: "#",
+                            children: /*#__PURE__*/ (0,
+                            __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$server$2f$route$2d$modules$2f$app$2d$page$2f$vendored$2f$rsc$2f$react$2d$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$rsc$5d$__$28$ecmascript$29$__[
+                              "jsxDEV"
+                            ])(
+                              __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$lucide$2d$react$2f$dist$2f$esm$2f$icons$2f$facebook$2e$js__$5b$app$2d$rsc$5d$__$28$ecmascript$29$__$3c$export__default__as__FacebookIcon$3e$__[
+                                "FacebookIcon"
+                              ],
+                              {
+                                className: "size-5",
+                              },
+                              void 0,
+                              false,
+                              {
+                                fileName:
+                                  "[project]/src/components/shadcn-studio/blocks/footer-component-01/footer-component-01.tsx",
+                                lineNumber: 26,
+                                columnNumber: 13,
+                              },
+                              ("TURBOPACK compile-time value", void 0),
+                            ),
+                          },
+                          void 0,
+                          false,
+                          {
+                            fileName:
+                              "[project]/src/components/shadcn-studio/blocks/footer-component-01/footer-component-01.tsx",
+                            lineNumber: 25,
+                            columnNumber: 11,
+                          },
+                          ("TURBOPACK compile-time value", void 0),
+                        ),
+                        /*#__PURE__*/ (0,
+                        __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$server$2f$route$2d$modules$2f$app$2d$page$2f$vendored$2f$rsc$2f$react$2d$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$rsc$5d$__$28$ecmascript$29$__[
+                          "jsxDEV"
+                        ])(
+                          "a",
+                          {
+                            href: "#",
+                            children: /*#__PURE__*/ (0,
+                            __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$server$2f$route$2d$modules$2f$app$2d$page$2f$vendored$2f$rsc$2f$react$2d$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$rsc$5d$__$28$ecmascript$29$__[
+                              "jsxDEV"
+                            ])(
+                              __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$lucide$2d$react$2f$dist$2f$esm$2f$icons$2f$instagram$2e$js__$5b$app$2d$rsc$5d$__$28$ecmascript$29$__$3c$export__default__as__InstagramIcon$3e$__[
+                                "InstagramIcon"
+                              ],
+                              {
+                                className: "size-5",
+                              },
+                              void 0,
+                              false,
+                              {
+                                fileName:
+                                  "[project]/src/components/shadcn-studio/blocks/footer-component-01/footer-component-01.tsx",
+                                lineNumber: 29,
+                                columnNumber: 13,
+                              },
+                              ("TURBOPACK compile-time value", void 0),
+                            ),
+                          },
+                          void 0,
+                          false,
+                          {
+                            fileName:
+                              "[project]/src/components/shadcn-studio/blocks/footer-component-01/footer-component-01.tsx",
+                            lineNumber: 28,
+                            columnNumber: 11,
+                          },
+                          ("TURBOPACK compile-time value", void 0),
+                        ),
+                        /*#__PURE__*/ (0,
+                        __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$server$2f$route$2d$modules$2f$app$2d$page$2f$vendored$2f$rsc$2f$react$2d$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$rsc$5d$__$28$ecmascript$29$__[
+                          "jsxDEV"
+                        ])(
+                          "a",
+                          {
+                            href: "#",
+                            children: /*#__PURE__*/ (0,
+                            __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$server$2f$route$2d$modules$2f$app$2d$page$2f$vendored$2f$rsc$2f$react$2d$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$rsc$5d$__$28$ecmascript$29$__[
+                              "jsxDEV"
+                            ])(
+                              __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$lucide$2d$react$2f$dist$2f$esm$2f$icons$2f$twitter$2e$js__$5b$app$2d$rsc$5d$__$28$ecmascript$29$__$3c$export__default__as__TwitterIcon$3e$__[
+                                "TwitterIcon"
+                              ],
+                              {
+                                className: "size-5",
+                              },
+                              void 0,
+                              false,
+                              {
+                                fileName:
+                                  "[project]/src/components/shadcn-studio/blocks/footer-component-01/footer-component-01.tsx",
+                                lineNumber: 32,
+                                columnNumber: 13,
+                              },
+                              ("TURBOPACK compile-time value", void 0),
+                            ),
+                          },
+                          void 0,
+                          false,
+                          {
+                            fileName:
+                              "[project]/src/components/shadcn-studio/blocks/footer-component-01/footer-component-01.tsx",
+                            lineNumber: 31,
+                            columnNumber: 11,
+                          },
+                          ("TURBOPACK compile-time value", void 0),
+                        ),
+                        /*#__PURE__*/ (0,
+                        __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$server$2f$route$2d$modules$2f$app$2d$page$2f$vendored$2f$rsc$2f$react$2d$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$rsc$5d$__$28$ecmascript$29$__[
+                          "jsxDEV"
+                        ])(
+                          "a",
+                          {
+                            href: "#",
+                            children: /*#__PURE__*/ (0,
+                            __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$server$2f$route$2d$modules$2f$app$2d$page$2f$vendored$2f$rsc$2f$react$2d$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$rsc$5d$__$28$ecmascript$29$__[
+                              "jsxDEV"
+                            ])(
+                              __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$lucide$2d$react$2f$dist$2f$esm$2f$icons$2f$youtube$2e$js__$5b$app$2d$rsc$5d$__$28$ecmascript$29$__$3c$export__default__as__YoutubeIcon$3e$__[
+                                "YoutubeIcon"
+                              ],
+                              {
+                                className: "size-5",
+                              },
+                              void 0,
+                              false,
+                              {
+                                fileName:
+                                  "[project]/src/components/shadcn-studio/blocks/footer-component-01/footer-component-01.tsx",
+                                lineNumber: 35,
+                                columnNumber: 13,
+                              },
+                              ("TURBOPACK compile-time value", void 0),
+                            ),
+                          },
+                          void 0,
+                          false,
+                          {
+                            fileName:
+                              "[project]/src/components/shadcn-studio/blocks/footer-component-01/footer-component-01.tsx",
+                            lineNumber: 34,
+                            columnNumber: 11,
+                          },
+                          ("TURBOPACK compile-time value", void 0),
+                        ),
+                      ],
+                    },
+                    void 0,
+                    true,
+                    {
+                      fileName:
+                        "[project]/src/components/shadcn-studio/blocks/footer-component-01/footer-component-01.tsx",
+                      lineNumber: 24,
+                      columnNumber: 9,
+                    },
+                    ("TURBOPACK compile-time value", void 0),
+                  ),
+                ],
+              },
+              void 0,
+              true,
+              {
+                fileName:
+                  "[project]/src/components/shadcn-studio/blocks/footer-component-01/footer-component-01.tsx",
                 lineNumber: 10,
-                columnNumber: 7
-            }, ("TURBOPACK compile-time value", void 0)),
-            /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$server$2f$route$2d$modules$2f$app$2d$page$2f$vendored$2f$rsc$2f$react$2d$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$rsc$5d$__$28$ecmascript$29$__["jsxDEV"])(__TURBOPACK__imported__module__$5b$project$5d2f$src$2f$components$2f$ui$2f$separator$2e$tsx__$5b$app$2d$rsc$5d$__$28$ecmascript$29$__["Separator"], {}, void 0, false, {
-                fileName: "[project]/src/components/shadcn-studio/blocks/footer-component-01/footer-component-01.tsx",
+                columnNumber: 7,
+              },
+              ("TURBOPACK compile-time value", void 0),
+            ),
+            /*#__PURE__*/ (0,
+            __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$server$2f$route$2d$modules$2f$app$2d$page$2f$vendored$2f$rsc$2f$react$2d$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$rsc$5d$__$28$ecmascript$29$__[
+              "jsxDEV"
+            ])(
+              __TURBOPACK__imported__module__$5b$project$5d2f$src$2f$components$2f$ui$2f$separator$2e$tsx__$5b$app$2d$rsc$5d$__$28$ecmascript$29$__[
+                "Separator"
+              ],
+              {},
+              void 0,
+              false,
+              {
+                fileName:
+                  "[project]/src/components/shadcn-studio/blocks/footer-component-01/footer-component-01.tsx",
                 lineNumber: 40,
-                columnNumber: 7
-            }, ("TURBOPACK compile-time value", void 0)),
-            /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$server$2f$route$2d$modules$2f$app$2d$page$2f$vendored$2f$rsc$2f$react$2d$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$rsc$5d$__$28$ecmascript$29$__["jsxDEV"])("div", {
-                className: "mx-auto flex max-w-7xl justify-center px-4 py-8 sm:px-6",
-                children: /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$server$2f$route$2d$modules$2f$app$2d$page$2f$vendored$2f$rsc$2f$react$2d$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$rsc$5d$__$28$ecmascript$29$__["jsxDEV"])("p", {
+                columnNumber: 7,
+              },
+              ("TURBOPACK compile-time value", void 0),
+            ),
+            /*#__PURE__*/ (0,
+            __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$server$2f$route$2d$modules$2f$app$2d$page$2f$vendored$2f$rsc$2f$react$2d$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$rsc$5d$__$28$ecmascript$29$__[
+              "jsxDEV"
+            ])(
+              "div",
+              {
+                className:
+                  "mx-auto flex max-w-7xl justify-center px-4 py-8 sm:px-6",
+                children: /*#__PURE__*/ (0,
+                __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$server$2f$route$2d$modules$2f$app$2d$page$2f$vendored$2f$rsc$2f$react$2d$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$rsc$5d$__$28$ecmascript$29$__[
+                  "jsxDEV"
+                ])(
+                  "p",
+                  {
                     className: "text-center font-medium text-balance",
                     children: [
-                        `©${new Date().getFullYear()}`,
-                        " ",
-                        /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$server$2f$route$2d$modules$2f$app$2d$page$2f$vendored$2f$rsc$2f$react$2d$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$rsc$5d$__$28$ecmascript$29$__["jsxDEV"])("a", {
-                            href: "#",
-                            children: "Shadcn/studio"
-                        }, void 0, false, {
-                            fileName: "[project]/src/components/shadcn-studio/blocks/footer-component-01/footer-component-01.tsx",
-                            lineNumber: 44,
-                            columnNumber: 44
-                        }, ("TURBOPACK compile-time value", void 0)),
-                        ", Made with ❤️ for better web."
-                    ]
-                }, void 0, true, {
-                    fileName: "[project]/src/components/shadcn-studio/blocks/footer-component-01/footer-component-01.tsx",
+                      `©${new Date().getFullYear()}`,
+                      " ",
+                      /*#__PURE__*/ (0,
+                      __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$server$2f$route$2d$modules$2f$app$2d$page$2f$vendored$2f$rsc$2f$react$2d$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$rsc$5d$__$28$ecmascript$29$__[
+                        "jsxDEV"
+                      ])(
+                        "a",
+                        {
+                          href: "#",
+                          children: "Shadcn/studio",
+                        },
+                        void 0,
+                        false,
+                        {
+                          fileName:
+                            "[project]/src/components/shadcn-studio/blocks/footer-component-01/footer-component-01.tsx",
+                          lineNumber: 44,
+                          columnNumber: 44,
+                        },
+                        ("TURBOPACK compile-time value", void 0),
+                      ),
+                      ", Made with ❤️ for better web.",
+                    ],
+                  },
+                  void 0,
+                  true,
+                  {
+                    fileName:
+                      "[project]/src/components/shadcn-studio/blocks/footer-component-01/footer-component-01.tsx",
                     lineNumber: 43,
-                    columnNumber: 9
-                }, ("TURBOPACK compile-time value", void 0))
-            }, void 0, false, {
-                fileName: "[project]/src/components/shadcn-studio/blocks/footer-component-01/footer-component-01.tsx",
+                    columnNumber: 9,
+                  },
+                  ("TURBOPACK compile-time value", void 0),
+                ),
+              },
+              void 0,
+              false,
+              {
+                fileName:
+                  "[project]/src/components/shadcn-studio/blocks/footer-component-01/footer-component-01.tsx",
                 lineNumber: 42,
-                columnNumber: 7
-            }, ("TURBOPACK compile-time value", void 0))
-        ]
-    }, void 0, true, {
-        fileName: "[project]/src/components/shadcn-studio/blocks/footer-component-01/footer-component-01.tsx",
-        lineNumber: 9,
-        columnNumber: 5
-    }, ("TURBOPACK compile-time value", void 0));
-};
-const __TURBOPACK__default__export__ = Footer;
-}),
-"[project]/src/components/ui/card.tsx [app-rsc] (ecmascript)", ((__turbopack_context__) => {
-"use strict";
+                columnNumber: 7,
+              },
+              ("TURBOPACK compile-time value", void 0),
+            ),
+          ],
+        },
+        void 0,
+        true,
+        {
+          fileName:
+            "[project]/src/components/shadcn-studio/blocks/footer-component-01/footer-component-01.tsx",
+          lineNumber: 9,
+          columnNumber: 5,
+        },
+        ("TURBOPACK compile-time value", void 0),
+      );
+    };
+    const __TURBOPACK__default__export__ = Footer;
+  },
+  "[project]/src/components/ui/card.tsx [app-rsc] (ecmascript)",
+  (__turbopack_context__) => {
+    "use strict";
 
-__turbopack_context__.s([
-    "Card",
-    ()=>Card,
-    "CardAction",
-    ()=>CardAction,
-    "CardContent",
-    ()=>CardContent,
-    "CardDescription",
-    ()=>CardDescription,
-    "CardFooter",
-    ()=>CardFooter,
-    "CardHeader",
-    ()=>CardHeader,
-    "CardTitle",
-    ()=>CardTitle
-]);
-var __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$server$2f$route$2d$modules$2f$app$2d$page$2f$vendored$2f$rsc$2f$react$2d$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$rsc$5d$__$28$ecmascript$29$__ = __turbopack_context__.i("[project]/node_modules/next/dist/server/route-modules/app-page/vendored/rsc/react-jsx-dev-runtime.js [app-rsc] (ecmascript)");
-var __TURBOPACK__imported__module__$5b$project$5d2f$src$2f$lib$2f$utils$2e$ts__$5b$app$2d$rsc$5d$__$28$ecmascript$29$__ = __turbopack_context__.i("[project]/src/lib/utils.ts [app-rsc] (ecmascript)");
-;
-;
-function Card({ className, ...props }) {
-    return /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$server$2f$route$2d$modules$2f$app$2d$page$2f$vendored$2f$rsc$2f$react$2d$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$rsc$5d$__$28$ecmascript$29$__["jsxDEV"])("div", {
-        "data-slot": "card",
-        className: (0, __TURBOPACK__imported__module__$5b$project$5d2f$src$2f$lib$2f$utils$2e$ts__$5b$app$2d$rsc$5d$__$28$ecmascript$29$__["cn"])("bg-card text-card-foreground flex flex-col gap-6 rounded-xl border py-6 shadow-sm", className),
-        ...props
-    }, void 0, false, {
-        fileName: "[project]/src/components/ui/card.tsx",
-        lineNumber: 7,
-        columnNumber: 5
-    }, this);
-}
-function CardHeader({ className, ...props }) {
-    return /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$server$2f$route$2d$modules$2f$app$2d$page$2f$vendored$2f$rsc$2f$react$2d$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$rsc$5d$__$28$ecmascript$29$__["jsxDEV"])("div", {
-        "data-slot": "card-header",
-        className: (0, __TURBOPACK__imported__module__$5b$project$5d2f$src$2f$lib$2f$utils$2e$ts__$5b$app$2d$rsc$5d$__$28$ecmascript$29$__["cn"])("@container/card-header grid auto-rows-min grid-rows-[auto_auto] items-start gap-2 px-6 has-data-[slot=card-action]:grid-cols-[1fr_auto] [.border-b]:pb-6", className),
-        ...props
-    }, void 0, false, {
-        fileName: "[project]/src/components/ui/card.tsx",
-        lineNumber: 20,
-        columnNumber: 5
-    }, this);
-}
-function CardTitle({ className, ...props }) {
-    return /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$server$2f$route$2d$modules$2f$app$2d$page$2f$vendored$2f$rsc$2f$react$2d$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$rsc$5d$__$28$ecmascript$29$__["jsxDEV"])("div", {
-        "data-slot": "card-title",
-        className: (0, __TURBOPACK__imported__module__$5b$project$5d2f$src$2f$lib$2f$utils$2e$ts__$5b$app$2d$rsc$5d$__$28$ecmascript$29$__["cn"])("leading-none font-semibold", className),
-        ...props
-    }, void 0, false, {
-        fileName: "[project]/src/components/ui/card.tsx",
-        lineNumber: 33,
-        columnNumber: 5
-    }, this);
-}
-function CardDescription({ className, ...props }) {
-    return /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$server$2f$route$2d$modules$2f$app$2d$page$2f$vendored$2f$rsc$2f$react$2d$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$rsc$5d$__$28$ecmascript$29$__["jsxDEV"])("div", {
-        "data-slot": "card-description",
-        className: (0, __TURBOPACK__imported__module__$5b$project$5d2f$src$2f$lib$2f$utils$2e$ts__$5b$app$2d$rsc$5d$__$28$ecmascript$29$__["cn"])("text-muted-foreground text-sm", className),
-        ...props
-    }, void 0, false, {
-        fileName: "[project]/src/components/ui/card.tsx",
-        lineNumber: 43,
-        columnNumber: 5
-    }, this);
-}
-function CardAction({ className, ...props }) {
-    return /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$server$2f$route$2d$modules$2f$app$2d$page$2f$vendored$2f$rsc$2f$react$2d$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$rsc$5d$__$28$ecmascript$29$__["jsxDEV"])("div", {
-        "data-slot": "card-action",
-        className: (0, __TURBOPACK__imported__module__$5b$project$5d2f$src$2f$lib$2f$utils$2e$ts__$5b$app$2d$rsc$5d$__$28$ecmascript$29$__["cn"])("col-start-2 row-span-2 row-start-1 self-start justify-self-end", className),
-        ...props
-    }, void 0, false, {
-        fileName: "[project]/src/components/ui/card.tsx",
-        lineNumber: 53,
-        columnNumber: 5
-    }, this);
-}
-function CardContent({ className, ...props }) {
-    return /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$server$2f$route$2d$modules$2f$app$2d$page$2f$vendored$2f$rsc$2f$react$2d$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$rsc$5d$__$28$ecmascript$29$__["jsxDEV"])("div", {
-        "data-slot": "card-content",
-        className: (0, __TURBOPACK__imported__module__$5b$project$5d2f$src$2f$lib$2f$utils$2e$ts__$5b$app$2d$rsc$5d$__$28$ecmascript$29$__["cn"])("px-6", className),
-        ...props
-    }, void 0, false, {
-        fileName: "[project]/src/components/ui/card.tsx",
-        lineNumber: 66,
-        columnNumber: 5
-    }, this);
-}
-function CardFooter({ className, ...props }) {
-    return /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$server$2f$route$2d$modules$2f$app$2d$page$2f$vendored$2f$rsc$2f$react$2d$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$rsc$5d$__$28$ecmascript$29$__["jsxDEV"])("div", {
-        "data-slot": "card-footer",
-        className: (0, __TURBOPACK__imported__module__$5b$project$5d2f$src$2f$lib$2f$utils$2e$ts__$5b$app$2d$rsc$5d$__$28$ecmascript$29$__["cn"])("flex items-center px-6 [.border-t]:pt-6", className),
-        ...props
-    }, void 0, false, {
-        fileName: "[project]/src/components/ui/card.tsx",
-        lineNumber: 76,
-        columnNumber: 5
-    }, this);
-}
-;
-}),
-"[project]/src/components/ui/WikiCard.tsx [app-rsc] (ecmascript)", ((__turbopack_context__) => {
-"use strict";
+    __turbopack_context__.s([
+      "Card",
+      () => Card,
+      "CardAction",
+      () => CardAction,
+      "CardContent",
+      () => CardContent,
+      "CardDescription",
+      () => CardDescription,
+      "CardFooter",
+      () => CardFooter,
+      "CardHeader",
+      () => CardHeader,
+      "CardTitle",
+      () => CardTitle,
+    ]);
+    var __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$server$2f$route$2d$modules$2f$app$2d$page$2f$vendored$2f$rsc$2f$react$2d$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$rsc$5d$__$28$ecmascript$29$__ =
+      __turbopack_context__.i(
+        "[project]/node_modules/next/dist/server/route-modules/app-page/vendored/rsc/react-jsx-dev-runtime.js [app-rsc] (ecmascript)",
+      );
+    var __TURBOPACK__imported__module__$5b$project$5d2f$src$2f$lib$2f$utils$2e$ts__$5b$app$2d$rsc$5d$__$28$ecmascript$29$__ =
+      __turbopack_context__.i(
+        "[project]/src/lib/utils.ts [app-rsc] (ecmascript)",
+      );
+    function Card({ className, ...props }) {
+      return /*#__PURE__*/ (0,
+      __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$server$2f$route$2d$modules$2f$app$2d$page$2f$vendored$2f$rsc$2f$react$2d$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$rsc$5d$__$28$ecmascript$29$__[
+        "jsxDEV"
+      ])(
+        "div",
+        {
+          "data-slot": "card",
+          className: (0,
+          __TURBOPACK__imported__module__$5b$project$5d2f$src$2f$lib$2f$utils$2e$ts__$5b$app$2d$rsc$5d$__$28$ecmascript$29$__[
+            "cn"
+          ])(
+            "bg-card text-card-foreground flex flex-col gap-6 rounded-xl border py-6 shadow-sm",
+            className,
+          ),
+          ...props,
+        },
+        void 0,
+        false,
+        {
+          fileName: "[project]/src/components/ui/card.tsx",
+          lineNumber: 7,
+          columnNumber: 5,
+        },
+        this,
+      );
+    }
+    function CardHeader({ className, ...props }) {
+      return /*#__PURE__*/ (0,
+      __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$server$2f$route$2d$modules$2f$app$2d$page$2f$vendored$2f$rsc$2f$react$2d$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$rsc$5d$__$28$ecmascript$29$__[
+        "jsxDEV"
+      ])(
+        "div",
+        {
+          "data-slot": "card-header",
+          className: (0,
+          __TURBOPACK__imported__module__$5b$project$5d2f$src$2f$lib$2f$utils$2e$ts__$5b$app$2d$rsc$5d$__$28$ecmascript$29$__[
+            "cn"
+          ])(
+            "@container/card-header grid auto-rows-min grid-rows-[auto_auto] items-start gap-2 px-6 has-data-[slot=card-action]:grid-cols-[1fr_auto] [.border-b]:pb-6",
+            className,
+          ),
+          ...props,
+        },
+        void 0,
+        false,
+        {
+          fileName: "[project]/src/components/ui/card.tsx",
+          lineNumber: 20,
+          columnNumber: 5,
+        },
+        this,
+      );
+    }
+    function CardTitle({ className, ...props }) {
+      return /*#__PURE__*/ (0,
+      __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$server$2f$route$2d$modules$2f$app$2d$page$2f$vendored$2f$rsc$2f$react$2d$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$rsc$5d$__$28$ecmascript$29$__[
+        "jsxDEV"
+      ])(
+        "div",
+        {
+          "data-slot": "card-title",
+          className: (0,
+          __TURBOPACK__imported__module__$5b$project$5d2f$src$2f$lib$2f$utils$2e$ts__$5b$app$2d$rsc$5d$__$28$ecmascript$29$__[
+            "cn"
+          ])("leading-none font-semibold", className),
+          ...props,
+        },
+        void 0,
+        false,
+        {
+          fileName: "[project]/src/components/ui/card.tsx",
+          lineNumber: 33,
+          columnNumber: 5,
+        },
+        this,
+      );
+    }
+    function CardDescription({ className, ...props }) {
+      return /*#__PURE__*/ (0,
+      __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$server$2f$route$2d$modules$2f$app$2d$page$2f$vendored$2f$rsc$2f$react$2d$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$rsc$5d$__$28$ecmascript$29$__[
+        "jsxDEV"
+      ])(
+        "div",
+        {
+          "data-slot": "card-description",
+          className: (0,
+          __TURBOPACK__imported__module__$5b$project$5d2f$src$2f$lib$2f$utils$2e$ts__$5b$app$2d$rsc$5d$__$28$ecmascript$29$__[
+            "cn"
+          ])("text-muted-foreground text-sm", className),
+          ...props,
+        },
+        void 0,
+        false,
+        {
+          fileName: "[project]/src/components/ui/card.tsx",
+          lineNumber: 43,
+          columnNumber: 5,
+        },
+        this,
+      );
+    }
+    function CardAction({ className, ...props }) {
+      return /*#__PURE__*/ (0,
+      __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$server$2f$route$2d$modules$2f$app$2d$page$2f$vendored$2f$rsc$2f$react$2d$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$rsc$5d$__$28$ecmascript$29$__[
+        "jsxDEV"
+      ])(
+        "div",
+        {
+          "data-slot": "card-action",
+          className: (0,
+          __TURBOPACK__imported__module__$5b$project$5d2f$src$2f$lib$2f$utils$2e$ts__$5b$app$2d$rsc$5d$__$28$ecmascript$29$__[
+            "cn"
+          ])(
+            "col-start-2 row-span-2 row-start-1 self-start justify-self-end",
+            className,
+          ),
+          ...props,
+        },
+        void 0,
+        false,
+        {
+          fileName: "[project]/src/components/ui/card.tsx",
+          lineNumber: 53,
+          columnNumber: 5,
+        },
+        this,
+      );
+    }
+    function CardContent({ className, ...props }) {
+      return /*#__PURE__*/ (0,
+      __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$server$2f$route$2d$modules$2f$app$2d$page$2f$vendored$2f$rsc$2f$react$2d$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$rsc$5d$__$28$ecmascript$29$__[
+        "jsxDEV"
+      ])(
+        "div",
+        {
+          "data-slot": "card-content",
+          className: (0,
+          __TURBOPACK__imported__module__$5b$project$5d2f$src$2f$lib$2f$utils$2e$ts__$5b$app$2d$rsc$5d$__$28$ecmascript$29$__[
+            "cn"
+          ])("px-6", className),
+          ...props,
+        },
+        void 0,
+        false,
+        {
+          fileName: "[project]/src/components/ui/card.tsx",
+          lineNumber: 66,
+          columnNumber: 5,
+        },
+        this,
+      );
+    }
+    function CardFooter({ className, ...props }) {
+      return /*#__PURE__*/ (0,
+      __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$server$2f$route$2d$modules$2f$app$2d$page$2f$vendored$2f$rsc$2f$react$2d$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$rsc$5d$__$28$ecmascript$29$__[
+        "jsxDEV"
+      ])(
+        "div",
+        {
+          "data-slot": "card-footer",
+          className: (0,
+          __TURBOPACK__imported__module__$5b$project$5d2f$src$2f$lib$2f$utils$2e$ts__$5b$app$2d$rsc$5d$__$28$ecmascript$29$__[
+            "cn"
+          ])("flex items-center px-6 [.border-t]:pt-6", className),
+          ...props,
+        },
+        void 0,
+        false,
+        {
+          fileName: "[project]/src/components/ui/card.tsx",
+          lineNumber: 76,
+          columnNumber: 5,
+        },
+        this,
+      );
+    }
+  },
+  "[project]/src/components/ui/WikiCard.tsx [app-rsc] (ecmascript)",
+  (__turbopack_context__) => {
+    "use strict";
 
-__turbopack_context__.s([
-    "WikiCard",
-    ()=>WikiCard
-]);
-var __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$server$2f$route$2d$modules$2f$app$2d$page$2f$vendored$2f$rsc$2f$react$2d$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$rsc$5d$__$28$ecmascript$29$__ = __turbopack_context__.i("[project]/node_modules/next/dist/server/route-modules/app-page/vendored/rsc/react-jsx-dev-runtime.js [app-rsc] (ecmascript)");
-var __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$client$2f$app$2d$dir$2f$link$2e$react$2d$server$2e$js__$5b$app$2d$rsc$5d$__$28$ecmascript$29$__ = __turbopack_context__.i("[project]/node_modules/next/dist/client/app-dir/link.react-server.js [app-rsc] (ecmascript)");
-var __TURBOPACK__imported__module__$5b$project$5d2f$src$2f$components$2f$ui$2f$card$2e$tsx__$5b$app$2d$rsc$5d$__$28$ecmascript$29$__ = __turbopack_context__.i("[project]/src/components/ui/card.tsx [app-rsc] (ecmascript)");
-;
-;
-;
-function WikiCard({ title, author, date, summary, href }) {
-    return /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$server$2f$route$2d$modules$2f$app$2d$page$2f$vendored$2f$rsc$2f$react$2d$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$rsc$5d$__$28$ecmascript$29$__["jsxDEV"])(__TURBOPACK__imported__module__$5b$project$5d2f$src$2f$components$2f$ui$2f$card$2e$tsx__$5b$app$2d$rsc$5d$__$28$ecmascript$29$__["Card"], {
-        children: [
-            /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$server$2f$route$2d$modules$2f$app$2d$page$2f$vendored$2f$rsc$2f$react$2d$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$rsc$5d$__$28$ecmascript$29$__["jsxDEV"])(__TURBOPACK__imported__module__$5b$project$5d2f$src$2f$components$2f$ui$2f$card$2e$tsx__$5b$app$2d$rsc$5d$__$28$ecmascript$29$__["CardHeader"], {
+    __turbopack_context__.s(["WikiCard", () => WikiCard]);
+    var __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$server$2f$route$2d$modules$2f$app$2d$page$2f$vendored$2f$rsc$2f$react$2d$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$rsc$5d$__$28$ecmascript$29$__ =
+      __turbopack_context__.i(
+        "[project]/node_modules/next/dist/server/route-modules/app-page/vendored/rsc/react-jsx-dev-runtime.js [app-rsc] (ecmascript)",
+      );
+    var __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$client$2f$app$2d$dir$2f$link$2e$react$2d$server$2e$js__$5b$app$2d$rsc$5d$__$28$ecmascript$29$__ =
+      __turbopack_context__.i(
+        "[project]/node_modules/next/dist/client/app-dir/link.react-server.js [app-rsc] (ecmascript)",
+      );
+    var __TURBOPACK__imported__module__$5b$project$5d2f$src$2f$components$2f$ui$2f$card$2e$tsx__$5b$app$2d$rsc$5d$__$28$ecmascript$29$__ =
+      __turbopack_context__.i(
+        "[project]/src/components/ui/card.tsx [app-rsc] (ecmascript)",
+      );
+    function WikiCard({ title, author, date, summary, href }) {
+      return /*#__PURE__*/ (0,
+      __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$server$2f$route$2d$modules$2f$app$2d$page$2f$vendored$2f$rsc$2f$react$2d$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$rsc$5d$__$28$ecmascript$29$__[
+        "jsxDEV"
+      ])(
+        __TURBOPACK__imported__module__$5b$project$5d2f$src$2f$components$2f$ui$2f$card$2e$tsx__$5b$app$2d$rsc$5d$__$28$ecmascript$29$__[
+          "Card"
+        ],
+        {
+          children: [
+            /*#__PURE__*/ (0,
+            __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$server$2f$route$2d$modules$2f$app$2d$page$2f$vendored$2f$rsc$2f$react$2d$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$rsc$5d$__$28$ecmascript$29$__[
+              "jsxDEV"
+            ])(
+              __TURBOPACK__imported__module__$5b$project$5d2f$src$2f$components$2f$ui$2f$card$2e$tsx__$5b$app$2d$rsc$5d$__$28$ecmascript$29$__[
+                "CardHeader"
+              ],
+              {
                 className: "pb-2",
                 children: [
-                    /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$server$2f$route$2d$modules$2f$app$2d$page$2f$vendored$2f$rsc$2f$react$2d$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$rsc$5d$__$28$ecmascript$29$__["jsxDEV"])("div", {
-                        className: "flex items-center gap-2 text-xs text-muted-foreground",
-                        children: [
-                            /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$server$2f$route$2d$modules$2f$app$2d$page$2f$vendored$2f$rsc$2f$react$2d$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$rsc$5d$__$28$ecmascript$29$__["jsxDEV"])("span", {
-                                children: author
-                            }, void 0, false, {
-                                fileName: "[project]/src/components/ui/WikiCard.tsx",
-                                lineNumber: 30,
-                                columnNumber: 11
-                            }, this),
-                            /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$server$2f$route$2d$modules$2f$app$2d$page$2f$vendored$2f$rsc$2f$react$2d$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$rsc$5d$__$28$ecmascript$29$__["jsxDEV"])("span", {
-                                children: "•"
-                            }, void 0, false, {
-                                fileName: "[project]/src/components/ui/WikiCard.tsx",
-                                lineNumber: 31,
-                                columnNumber: 11
-                            }, this),
-                            /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$server$2f$route$2d$modules$2f$app$2d$page$2f$vendored$2f$rsc$2f$react$2d$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$rsc$5d$__$28$ecmascript$29$__["jsxDEV"])("span", {
-                                children: date
-                            }, void 0, false, {
-                                fileName: "[project]/src/components/ui/WikiCard.tsx",
-                                lineNumber: 32,
-                                columnNumber: 11
-                            }, this)
-                        ]
-                    }, void 0, true, {
-                        fileName: "[project]/src/components/ui/WikiCard.tsx",
-                        lineNumber: 29,
-                        columnNumber: 9
-                    }, this),
-                    /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$server$2f$route$2d$modules$2f$app$2d$page$2f$vendored$2f$rsc$2f$react$2d$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$rsc$5d$__$28$ecmascript$29$__["jsxDEV"])(__TURBOPACK__imported__module__$5b$project$5d2f$src$2f$components$2f$ui$2f$card$2e$tsx__$5b$app$2d$rsc$5d$__$28$ecmascript$29$__["CardTitle"], {
-                        className: "text-lg",
-                        children: title
-                    }, void 0, false, {
-                        fileName: "[project]/src/components/ui/WikiCard.tsx",
-                        lineNumber: 34,
-                        columnNumber: 9
-                    }, this)
-                ]
-            }, void 0, true, {
+                  /*#__PURE__*/ (0,
+                  __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$server$2f$route$2d$modules$2f$app$2d$page$2f$vendored$2f$rsc$2f$react$2d$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$rsc$5d$__$28$ecmascript$29$__[
+                    "jsxDEV"
+                  ])(
+                    "div",
+                    {
+                      className:
+                        "flex items-center gap-2 text-xs text-muted-foreground",
+                      children: [
+                        /*#__PURE__*/ (0,
+                        __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$server$2f$route$2d$modules$2f$app$2d$page$2f$vendored$2f$rsc$2f$react$2d$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$rsc$5d$__$28$ecmascript$29$__[
+                          "jsxDEV"
+                        ])(
+                          "span",
+                          {
+                            children: author,
+                          },
+                          void 0,
+                          false,
+                          {
+                            fileName:
+                              "[project]/src/components/ui/WikiCard.tsx",
+                            lineNumber: 30,
+                            columnNumber: 11,
+                          },
+                          this,
+                        ),
+                        /*#__PURE__*/ (0,
+                        __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$server$2f$route$2d$modules$2f$app$2d$page$2f$vendored$2f$rsc$2f$react$2d$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$rsc$5d$__$28$ecmascript$29$__[
+                          "jsxDEV"
+                        ])(
+                          "span",
+                          {
+                            children: "•",
+                          },
+                          void 0,
+                          false,
+                          {
+                            fileName:
+                              "[project]/src/components/ui/WikiCard.tsx",
+                            lineNumber: 31,
+                            columnNumber: 11,
+                          },
+                          this,
+                        ),
+                        /*#__PURE__*/ (0,
+                        __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$server$2f$route$2d$modules$2f$app$2d$page$2f$vendored$2f$rsc$2f$react$2d$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$rsc$5d$__$28$ecmascript$29$__[
+                          "jsxDEV"
+                        ])(
+                          "span",
+                          {
+                            children: date,
+                          },
+                          void 0,
+                          false,
+                          {
+                            fileName:
+                              "[project]/src/components/ui/WikiCard.tsx",
+                            lineNumber: 32,
+                            columnNumber: 11,
+                          },
+                          this,
+                        ),
+                      ],
+                    },
+                    void 0,
+                    true,
+                    {
+                      fileName: "[project]/src/components/ui/WikiCard.tsx",
+                      lineNumber: 29,
+                      columnNumber: 9,
+                    },
+                    this,
+                  ),
+                  /*#__PURE__*/ (0,
+                  __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$server$2f$route$2d$modules$2f$app$2d$page$2f$vendored$2f$rsc$2f$react$2d$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$rsc$5d$__$28$ecmascript$29$__[
+                    "jsxDEV"
+                  ])(
+                    __TURBOPACK__imported__module__$5b$project$5d2f$src$2f$components$2f$ui$2f$card$2e$tsx__$5b$app$2d$rsc$5d$__$28$ecmascript$29$__[
+                      "CardTitle"
+                    ],
+                    {
+                      className: "text-lg",
+                      children: title,
+                    },
+                    void 0,
+                    false,
+                    {
+                      fileName: "[project]/src/components/ui/WikiCard.tsx",
+                      lineNumber: 34,
+                      columnNumber: 9,
+                    },
+                    this,
+                  ),
+                ],
+              },
+              void 0,
+              true,
+              {
                 fileName: "[project]/src/components/ui/WikiCard.tsx",
                 lineNumber: 28,
-                columnNumber: 7
-            }, this),
-            /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$server$2f$route$2d$modules$2f$app$2d$page$2f$vendored$2f$rsc$2f$react$2d$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$rsc$5d$__$28$ecmascript$29$__["jsxDEV"])(__TURBOPACK__imported__module__$5b$project$5d2f$src$2f$components$2f$ui$2f$card$2e$tsx__$5b$app$2d$rsc$5d$__$28$ecmascript$29$__["CardContent"], {
+                columnNumber: 7,
+              },
+              this,
+            ),
+            /*#__PURE__*/ (0,
+            __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$server$2f$route$2d$modules$2f$app$2d$page$2f$vendored$2f$rsc$2f$react$2d$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$rsc$5d$__$28$ecmascript$29$__[
+              "jsxDEV"
+            ])(
+              __TURBOPACK__imported__module__$5b$project$5d2f$src$2f$components$2f$ui$2f$card$2e$tsx__$5b$app$2d$rsc$5d$__$28$ecmascript$29$__[
+                "CardContent"
+              ],
+              {
                 className: "py-0",
-                children: /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$server$2f$route$2d$modules$2f$app$2d$page$2f$vendored$2f$rsc$2f$react$2d$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$rsc$5d$__$28$ecmascript$29$__["jsxDEV"])(__TURBOPACK__imported__module__$5b$project$5d2f$src$2f$components$2f$ui$2f$card$2e$tsx__$5b$app$2d$rsc$5d$__$28$ecmascript$29$__["CardDescription"], {
-                    children: summary
-                }, void 0, false, {
+                children: /*#__PURE__*/ (0,
+                __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$server$2f$route$2d$modules$2f$app$2d$page$2f$vendored$2f$rsc$2f$react$2d$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$rsc$5d$__$28$ecmascript$29$__[
+                  "jsxDEV"
+                ])(
+                  __TURBOPACK__imported__module__$5b$project$5d2f$src$2f$components$2f$ui$2f$card$2e$tsx__$5b$app$2d$rsc$5d$__$28$ecmascript$29$__[
+                    "CardDescription"
+                  ],
+                  {
+                    children: summary,
+                  },
+                  void 0,
+                  false,
+                  {
                     fileName: "[project]/src/components/ui/WikiCard.tsx",
                     lineNumber: 37,
-                    columnNumber: 9
-                }, this)
-            }, void 0, false, {
+                    columnNumber: 9,
+                  },
+                  this,
+                ),
+              },
+              void 0,
+              false,
+              {
                 fileName: "[project]/src/components/ui/WikiCard.tsx",
                 lineNumber: 36,
-                columnNumber: 7
-            }, this),
-            /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$server$2f$route$2d$modules$2f$app$2d$page$2f$vendored$2f$rsc$2f$react$2d$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$rsc$5d$__$28$ecmascript$29$__["jsxDEV"])(__TURBOPACK__imported__module__$5b$project$5d2f$src$2f$components$2f$ui$2f$card$2e$tsx__$5b$app$2d$rsc$5d$__$28$ecmascript$29$__["CardFooter"], {
+                columnNumber: 7,
+              },
+              this,
+            ),
+            /*#__PURE__*/ (0,
+            __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$server$2f$route$2d$modules$2f$app$2d$page$2f$vendored$2f$rsc$2f$react$2d$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$rsc$5d$__$28$ecmascript$29$__[
+              "jsxDEV"
+            ])(
+              __TURBOPACK__imported__module__$5b$project$5d2f$src$2f$components$2f$ui$2f$card$2e$tsx__$5b$app$2d$rsc$5d$__$28$ecmascript$29$__[
+                "CardFooter"
+              ],
+              {
                 className: "pt-2",
-                children: /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$server$2f$route$2d$modules$2f$app$2d$page$2f$vendored$2f$rsc$2f$react$2d$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$rsc$5d$__$28$ecmascript$29$__["jsxDEV"])(__TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$client$2f$app$2d$dir$2f$link$2e$react$2d$server$2e$js__$5b$app$2d$rsc$5d$__$28$ecmascript$29$__["default"], {
+                children: /*#__PURE__*/ (0,
+                __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$server$2f$route$2d$modules$2f$app$2d$page$2f$vendored$2f$rsc$2f$react$2d$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$rsc$5d$__$28$ecmascript$29$__[
+                  "jsxDEV"
+                ])(
+                  __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$client$2f$app$2d$dir$2f$link$2e$react$2d$server$2e$js__$5b$app$2d$rsc$5d$__$28$ecmascript$29$__[
+                    "default"
+                  ],
+                  {
                     href: href,
-                    className: "text-blue-600 hover:underline text-sm font-medium w-fit",
-                    children: "Read article →"
-                }, void 0, false, {
+                    className:
+                      "text-blue-600 hover:underline text-sm font-medium w-fit",
+                    children: "Read article →",
+                  },
+                  void 0,
+                  false,
+                  {
                     fileName: "[project]/src/components/ui/WikiCard.tsx",
                     lineNumber: 40,
-                    columnNumber: 9
-                }, this)
-            }, void 0, false, {
+                    columnNumber: 9,
+                  },
+                  this,
+                ),
+              },
+              void 0,
+              false,
+              {
                 fileName: "[project]/src/components/ui/WikiCard.tsx",
                 lineNumber: 39,
-                columnNumber: 7
-            }, this)
-        ]
-    }, void 0, true, {
-        fileName: "[project]/src/components/ui/WikiCard.tsx",
-        lineNumber: 27,
-        columnNumber: 5
-    }, this);
-}
-}),
-"[project]/src/app/page.tsx [app-rsc] (ecmascript)", ((__turbopack_context__) => {
-"use strict";
+                columnNumber: 7,
+              },
+              this,
+            ),
+          ],
+        },
+        void 0,
+        true,
+        {
+          fileName: "[project]/src/components/ui/WikiCard.tsx",
+          lineNumber: 27,
+          columnNumber: 5,
+        },
+        this,
+      );
+    }
+  },
+  "[project]/src/app/page.tsx [app-rsc] (ecmascript)",
+  (__turbopack_context__) => {
+    "use strict";
 
-__turbopack_context__.s([
-    "default",
-    ()=>Home
-]);
-var __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$server$2f$route$2d$modules$2f$app$2d$page$2f$vendored$2f$rsc$2f$react$2d$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$rsc$5d$__$28$ecmascript$29$__ = __turbopack_context__.i("[project]/node_modules/next/dist/server/route-modules/app-page/vendored/rsc/react-jsx-dev-runtime.js [app-rsc] (ecmascript)");
-var __TURBOPACK__imported__module__$5b$project$5d2f$src$2f$components$2f$nav$2f$nav$2d$bar$2e$tsx__$5b$app$2d$rsc$5d$__$28$ecmascript$29$__ = __turbopack_context__.i("[project]/src/components/nav/nav-bar.tsx [app-rsc] (ecmascript)");
-var __TURBOPACK__imported__module__$5b$project$5d2f$src$2f$components$2f$shadcn$2d$studio$2f$blocks$2f$footer$2d$component$2d$01$2f$footer$2d$component$2d$01$2e$tsx__$5b$app$2d$rsc$5d$__$28$ecmascript$29$__ = __turbopack_context__.i("[project]/src/components/shadcn-studio/blocks/footer-component-01/footer-component-01.tsx [app-rsc] (ecmascript)");
-var __TURBOPACK__imported__module__$5b$project$5d2f$src$2f$components$2f$ui$2f$WikiCard$2e$tsx__$5b$app$2d$rsc$5d$__$28$ecmascript$29$__ = __turbopack_context__.i("[project]/src/components/ui/WikiCard.tsx [app-rsc] (ecmascript)");
-;
-;
-;
-;
-function Home() {
-    return /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$server$2f$route$2d$modules$2f$app$2d$page$2f$vendored$2f$rsc$2f$react$2d$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$rsc$5d$__$28$ecmascript$29$__["jsxDEV"])("div", {
-        children: [
-            /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$server$2f$route$2d$modules$2f$app$2d$page$2f$vendored$2f$rsc$2f$react$2d$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$rsc$5d$__$28$ecmascript$29$__["jsxDEV"])(__TURBOPACK__imported__module__$5b$project$5d2f$src$2f$components$2f$nav$2f$nav$2d$bar$2e$tsx__$5b$app$2d$rsc$5d$__$28$ecmascript$29$__["NavBar"], {}, void 0, false, {
+    __turbopack_context__.s(["default", () => Home]);
+    var __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$server$2f$route$2d$modules$2f$app$2d$page$2f$vendored$2f$rsc$2f$react$2d$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$rsc$5d$__$28$ecmascript$29$__ =
+      __turbopack_context__.i(
+        "[project]/node_modules/next/dist/server/route-modules/app-page/vendored/rsc/react-jsx-dev-runtime.js [app-rsc] (ecmascript)",
+      );
+    var __TURBOPACK__imported__module__$5b$project$5d2f$src$2f$components$2f$nav$2f$nav$2d$bar$2e$tsx__$5b$app$2d$rsc$5d$__$28$ecmascript$29$__ =
+      __turbopack_context__.i(
+        "[project]/src/components/nav/nav-bar.tsx [app-rsc] (ecmascript)",
+      );
+    var __TURBOPACK__imported__module__$5b$project$5d2f$src$2f$components$2f$shadcn$2d$studio$2f$blocks$2f$footer$2d$component$2d$01$2f$footer$2d$component$2d$01$2e$tsx__$5b$app$2d$rsc$5d$__$28$ecmascript$29$__ =
+      __turbopack_context__.i(
+        "[project]/src/components/shadcn-studio/blocks/footer-component-01/footer-component-01.tsx [app-rsc] (ecmascript)",
+      );
+    var __TURBOPACK__imported__module__$5b$project$5d2f$src$2f$components$2f$ui$2f$WikiCard$2e$tsx__$5b$app$2d$rsc$5d$__$28$ecmascript$29$__ =
+      __turbopack_context__.i(
+        "[project]/src/components/ui/WikiCard.tsx [app-rsc] (ecmascript)",
+      );
+    function Home() {
+      return /*#__PURE__*/ (0,
+      __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$server$2f$route$2d$modules$2f$app$2d$page$2f$vendored$2f$rsc$2f$react$2d$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$rsc$5d$__$28$ecmascript$29$__[
+        "jsxDEV"
+      ])(
+        "div",
+        {
+          children: [
+            /*#__PURE__*/ (0,
+            __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$server$2f$route$2d$modules$2f$app$2d$page$2f$vendored$2f$rsc$2f$react$2d$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$rsc$5d$__$28$ecmascript$29$__[
+              "jsxDEV"
+            ])(
+              __TURBOPACK__imported__module__$5b$project$5d2f$src$2f$components$2f$nav$2f$nav$2d$bar$2e$tsx__$5b$app$2d$rsc$5d$__$28$ecmascript$29$__[
+                "NavBar"
+              ],
+              {},
+              void 0,
+              false,
+              {
                 fileName: "[project]/src/app/page.tsx",
                 lineNumber: 8,
-                columnNumber: 7
-            }, this),
-            /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$server$2f$route$2d$modules$2f$app$2d$page$2f$vendored$2f$rsc$2f$react$2d$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$rsc$5d$__$28$ecmascript$29$__["jsxDEV"])("main", {
+                columnNumber: 7,
+              },
+              this,
+            ),
+            /*#__PURE__*/ (0,
+            __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$server$2f$route$2d$modules$2f$app$2d$page$2f$vendored$2f$rsc$2f$react$2d$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$rsc$5d$__$28$ecmascript$29$__[
+              "jsxDEV"
+            ])(
+              "main",
+              {
                 className: "max-w-2xl mx-auto mt-10 flex flex-col gap-6",
                 children: [
-                    /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$server$2f$route$2d$modules$2f$app$2d$page$2f$vendored$2f$rsc$2f$react$2d$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$rsc$5d$__$28$ecmascript$29$__["jsxDEV"])(__TURBOPACK__imported__module__$5b$project$5d2f$src$2f$components$2f$ui$2f$WikiCard$2e$tsx__$5b$app$2d$rsc$5d$__$28$ecmascript$29$__["WikiCard"], {
-                        title: "Complete Intro to React",
-                        author: "Brian Holt",
-                        date: "Sep 2025",
-                        summary: "Learn React from the ground up with Brian Holt. Covers components, hooks, state, effects, and building modern UIs. Perfect for beginners and those wanting a solid foundation.",
-                        href: "https://frontendmasters.com/courses/complete-react-v9/"
-                    }, void 0, false, {
-                        fileName: "[project]/src/app/page.tsx",
-                        lineNumber: 10,
-                        columnNumber: 9
-                    }, this),
-                    /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$server$2f$route$2d$modules$2f$app$2d$page$2f$vendored$2f$rsc$2f$react$2d$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$rsc$5d$__$28$ecmascript$29$__["jsxDEV"])(__TURBOPACK__imported__module__$5b$project$5d2f$src$2f$components$2f$ui$2f$WikiCard$2e$tsx__$5b$app$2d$rsc$5d$__$28$ecmascript$29$__["WikiCard"], {
-                        title: "Rust for TypeScript Developers",
-                        author: "ThePrimeagen",
-                        date: "Sep 2025",
-                        summary: "ThePrimeagen teaches Rust to JavaScript/TypeScript devs. Dive into Rust's memory safety, ownership, and concurrency with fun, practical examples.",
-                        href: "https://frontendmasters.com/courses/rust-typescript/"
-                    }, void 0, false, {
-                        fileName: "[project]/src/app/page.tsx",
-                        lineNumber: 17,
-                        columnNumber: 9
-                    }, this),
-                    /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$server$2f$route$2d$modules$2f$app$2d$page$2f$vendored$2f$rsc$2f$react$2d$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$rsc$5d$__$28$ecmascript$29$__["jsxDEV"])(__TURBOPACK__imported__module__$5b$project$5d2f$src$2f$components$2f$ui$2f$WikiCard$2e$tsx__$5b$app$2d$rsc$5d$__$28$ecmascript$29$__["WikiCard"], {
-                        title: "API Design & Node.js",
-                        author: "Scott Moss",
-                        date: "Sep 2025",
-                        summary: "Scott Moss covers building robust APIs with Node.js. Learn REST, authentication, testing, and best practices for scalable backend services.",
-                        href: "https://frontendmasters.com/courses/api-design-nodejs/"
-                    }, void 0, false, {
-                        fileName: "[project]/src/app/page.tsx",
-                        lineNumber: 24,
-                        columnNumber: 9
-                    }, this),
-                    /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$server$2f$route$2d$modules$2f$app$2d$page$2f$vendored$2f$rsc$2f$react$2d$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$rsc$5d$__$28$ecmascript$29$__["jsxDEV"])(__TURBOPACK__imported__module__$5b$project$5d2f$src$2f$components$2f$ui$2f$WikiCard$2e$tsx__$5b$app$2d$rsc$5d$__$28$ecmascript$29$__["WikiCard"], {
-                        title: "CSS Grid & Flexbox",
-                        author: "Steve Kinney",
-                        date: "Sep 2025",
-                        summary: "Steve Kinney demystifies CSS Grid and Flexbox. Master layout techniques for responsive, modern web apps with hands-on demos and clear explanations.",
-                        href: "https://frontendmasters.com/courses/css-grid-flexbox-v2/"
-                    }, void 0, false, {
-                        fileName: "[project]/src/app/page.tsx",
-                        lineNumber: 31,
-                        columnNumber: 9
-                    }, this)
-                ]
-            }, void 0, true, {
+                  /*#__PURE__*/ (0,
+                  __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$server$2f$route$2d$modules$2f$app$2d$page$2f$vendored$2f$rsc$2f$react$2d$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$rsc$5d$__$28$ecmascript$29$__[
+                    "jsxDEV"
+                  ])(
+                    __TURBOPACK__imported__module__$5b$project$5d2f$src$2f$components$2f$ui$2f$WikiCard$2e$tsx__$5b$app$2d$rsc$5d$__$28$ecmascript$29$__[
+                      "WikiCard"
+                    ],
+                    {
+                      title: "Complete Intro to React",
+                      author: "Brian Holt",
+                      date: "Sep 2025",
+                      summary:
+                        "Learn React from the ground up with Brian Holt. Covers components, hooks, state, effects, and building modern UIs. Perfect for beginners and those wanting a solid foundation.",
+                      href: "https://frontendmasters.com/courses/complete-react-v9/",
+                    },
+                    void 0,
+                    false,
+                    {
+                      fileName: "[project]/src/app/page.tsx",
+                      lineNumber: 10,
+                      columnNumber: 9,
+                    },
+                    this,
+                  ),
+                  /*#__PURE__*/ (0,
+                  __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$server$2f$route$2d$modules$2f$app$2d$page$2f$vendored$2f$rsc$2f$react$2d$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$rsc$5d$__$28$ecmascript$29$__[
+                    "jsxDEV"
+                  ])(
+                    __TURBOPACK__imported__module__$5b$project$5d2f$src$2f$components$2f$ui$2f$WikiCard$2e$tsx__$5b$app$2d$rsc$5d$__$28$ecmascript$29$__[
+                      "WikiCard"
+                    ],
+                    {
+                      title: "Rust for TypeScript Developers",
+                      author: "ThePrimeagen",
+                      date: "Sep 2025",
+                      summary:
+                        "ThePrimeagen teaches Rust to JavaScript/TypeScript devs. Dive into Rust's memory safety, ownership, and concurrency with fun, practical examples.",
+                      href: "https://frontendmasters.com/courses/rust-typescript/",
+                    },
+                    void 0,
+                    false,
+                    {
+                      fileName: "[project]/src/app/page.tsx",
+                      lineNumber: 17,
+                      columnNumber: 9,
+                    },
+                    this,
+                  ),
+                  /*#__PURE__*/ (0,
+                  __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$server$2f$route$2d$modules$2f$app$2d$page$2f$vendored$2f$rsc$2f$react$2d$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$rsc$5d$__$28$ecmascript$29$__[
+                    "jsxDEV"
+                  ])(
+                    __TURBOPACK__imported__module__$5b$project$5d2f$src$2f$components$2f$ui$2f$WikiCard$2e$tsx__$5b$app$2d$rsc$5d$__$28$ecmascript$29$__[
+                      "WikiCard"
+                    ],
+                    {
+                      title: "API Design & Node.js",
+                      author: "Scott Moss",
+                      date: "Sep 2025",
+                      summary:
+                        "Scott Moss covers building robust APIs with Node.js. Learn REST, authentication, testing, and best practices for scalable backend services.",
+                      href: "https://frontendmasters.com/courses/api-design-nodejs/",
+                    },
+                    void 0,
+                    false,
+                    {
+                      fileName: "[project]/src/app/page.tsx",
+                      lineNumber: 24,
+                      columnNumber: 9,
+                    },
+                    this,
+                  ),
+                  /*#__PURE__*/ (0,
+                  __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$server$2f$route$2d$modules$2f$app$2d$page$2f$vendored$2f$rsc$2f$react$2d$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$rsc$5d$__$28$ecmascript$29$__[
+                    "jsxDEV"
+                  ])(
+                    __TURBOPACK__imported__module__$5b$project$5d2f$src$2f$components$2f$ui$2f$WikiCard$2e$tsx__$5b$app$2d$rsc$5d$__$28$ecmascript$29$__[
+                      "WikiCard"
+                    ],
+                    {
+                      title: "CSS Grid & Flexbox",
+                      author: "Steve Kinney",
+                      date: "Sep 2025",
+                      summary:
+                        "Steve Kinney demystifies CSS Grid and Flexbox. Master layout techniques for responsive, modern web apps with hands-on demos and clear explanations.",
+                      href: "https://frontendmasters.com/courses/css-grid-flexbox-v2/",
+                    },
+                    void 0,
+                    false,
+                    {
+                      fileName: "[project]/src/app/page.tsx",
+                      lineNumber: 31,
+                      columnNumber: 9,
+                    },
+                    this,
+                  ),
+                ],
+              },
+              void 0,
+              true,
+              {
                 fileName: "[project]/src/app/page.tsx",
                 lineNumber: 9,
-                columnNumber: 7
-            }, this),
-            /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$server$2f$route$2d$modules$2f$app$2d$page$2f$vendored$2f$rsc$2f$react$2d$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$rsc$5d$__$28$ecmascript$29$__["jsxDEV"])(__TURBOPACK__imported__module__$5b$project$5d2f$src$2f$components$2f$shadcn$2d$studio$2f$blocks$2f$footer$2d$component$2d$01$2f$footer$2d$component$2d$01$2e$tsx__$5b$app$2d$rsc$5d$__$28$ecmascript$29$__["default"], {}, void 0, false, {
+                columnNumber: 7,
+              },
+              this,
+            ),
+            /*#__PURE__*/ (0,
+            __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$server$2f$route$2d$modules$2f$app$2d$page$2f$vendored$2f$rsc$2f$react$2d$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$rsc$5d$__$28$ecmascript$29$__[
+              "jsxDEV"
+            ])(
+              __TURBOPACK__imported__module__$5b$project$5d2f$src$2f$components$2f$shadcn$2d$studio$2f$blocks$2f$footer$2d$component$2d$01$2f$footer$2d$component$2d$01$2e$tsx__$5b$app$2d$rsc$5d$__$28$ecmascript$29$__[
+                "default"
+              ],
+              {},
+              void 0,
+              false,
+              {
                 fileName: "[project]/src/app/page.tsx",
                 lineNumber: 39,
-                columnNumber: 7
-            }, this)
-        ]
-    }, void 0, true, {
-        fileName: "[project]/src/app/page.tsx",
-        lineNumber: 7,
-        columnNumber: 5
-    }, this);
-}
-}),
-"[project]/src/app/page.tsx [app-rsc] (ecmascript, Next.js Server Component)", ((__turbopack_context__) => {
-
-__turbopack_context__.n(__turbopack_context__.i("[project]/src/app/page.tsx [app-rsc] (ecmascript)"));
-}),
+                columnNumber: 7,
+              },
+              this,
+            ),
+          ],
+        },
+        void 0,
+        true,
+        {
+          fileName: "[project]/src/app/page.tsx",
+          lineNumber: 7,
+          columnNumber: 5,
+        },
+        this,
+      );
+    }
+  },
+  "[project]/src/app/page.tsx [app-rsc] (ecmascript, Next.js Server Component)",
+  (__turbopack_context__) => {
+    __turbopack_context__.n(
+      __turbopack_context__.i(
+        "[project]/src/app/page.tsx [app-rsc] (ecmascript)",
+      ),
+    );
+  },
 ];
 
 //# sourceMappingURL=%5Broot-of-the-server%5D__94dd11b1._.js.map
